@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kettle &amp; Crate · Wholesale pipeline</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f4f5f7; color: #1f2430; }
+  header { display: flex; align-items: center; gap: 12px; padding: 14px 24px; background: #fff; border-bottom: 1px solid #e3e6eb; }
+  header .logo { width: 30px; height: 30px; border-radius: 8px; background: #8a5a35; color: #fff; display: grid; place-items: center; font-weight: 700; }
+  header h1 { font-size: 18px; margin: 0; }
+  header .count { margin-left: auto; color: #6b7280; font-size: 14px; }
+  .board { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; padding: 20px 24px; }
+  .col h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: #6b7280; margin: 0 0 10px; }
+  .card { background: #fff; border: 1px solid #e3e6eb; border-radius: 10px; padding: 12px 14px; margin-bottom: 12px; cursor: pointer; }
+  .card:hover { border-color: #93c5fd; }
+  .card .company { font-weight: 600; }
+  .card .contact { color: #6b7280; font-size: 13px; margin-top: 2px; }
+  .card .row { display: flex; gap: 6px; margin-top: 8px; }
+  .badge { font-size: 12px; padding: 2px 8px; border-radius: 999px; font-weight: 600; }
+  .hi { background: #dcfce7; color: #166534; } .mid { background: #fef3c7; color: #92400e; } .lo { background: #f3f4f6; color: #6b7280; }
+  .draft { background: #e0e7ff; color: #3730a3; }
+  #drawer { position: fixed; top: 0; right: 0; width: 520px; height: 100vh; background: #fff; border-left: 1px solid #e3e6eb; box-shadow: -8px 0 24px rgba(0,0,0,.08); padding: 24px; overflow-y: auto; display: none; }
+  #drawer h3 { margin: 0 0 4px; } #drawer .meta { color: #6b7280; font-size: 14px; margin-bottom: 16px; }
+  #drawer pre { white-space: pre-wrap; font-family: inherit; background: #f9fafb; border: 1px solid #e3e6eb; border-radius: 8px; padding: 12px; }
+  #drawer button { float: right; border: 0; background: #f3f4f6; border-radius: 8px; padding: 6px 10px; cursor: pointer; }
+</style>
+</head>
+<body>
+<header><div class="logo">K</div><h1>Kettle &amp; Crate · Wholesale pipeline</h1><span class="count" id="count"></span></header>
+<div class="board" id="board"></div>
+<div id="drawer"></div>
+<script>
+  // Shows scored.json (after score.py) or leads.json (before). Run: python -m http.server 8080
+  const STAGES = ["new", "qualified", "nurture", "account manager", "disqualified"];
+  async function load() {
+    for (const file of ["scored.json", "leads.json"]) {
+      try { const r = await fetch(file, { cache: "no-store" }); if (r.ok) return r.json(); } catch (e) {}
+    }
+    return [];
+  }
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+  function open(lead) {
+    const d = document.getElementById("drawer"); d.replaceChildren(); d.style.display = "block";
+    const close = el("button", "", "Close"); close.onclick = () => d.style.display = "none"; d.append(close);
+    d.append(el("h3", "", lead.company), el("div", "meta", `${lead.name} · ${lead.contact_email}`));
+    if (lead.score !== undefined) d.append(el("p", "", `Score ${lead.score}/10 · ${lead.stage}`));
+    d.append(el("p", "", `They wrote: ${lead.message}`));
+    if (lead.facts) d.append(el("p", "", lead.facts.summary));
+    if (lead.draft) { d.append(el("h4", "", "Draft email")); d.append(el("pre", "", lead.draft)); }
+  }
+  load().then(leads => {
+    document.getElementById("count").textContent = `${leads.length} leads`;
+    const board = document.getElementById("board");
+    for (const stage of STAGES) {
+      const col = el("div", "col"); col.append(el("h2", "", stage));
+      for (const lead of leads.filter(l => (l.stage || "new") === stage)) {
+        const card = el("div", "card");
+        card.append(el("div", "company", lead.company), el("div", "contact", lead.name));
+        const row = el("div", "row");
+        if (lead.score !== undefined) row.append(el("span", "badge " + (lead.score >= 6 ? "hi" : lead.score >= 4 ? "mid" : "lo"), `${lead.score}/10`));
+        if (lead.draft) row.append(el("span", "badge draft", "draft ready"));
+        card.append(row); card.onclick = () => open(lead); col.append(card);
+      }
+      board.append(col);
+    }
+  });
+</script>
+</body>
+</html>

@@ -9,3 +9,6 @@ venv/
 # files the agents create when you run them
 triaged.json
 outbox.json
+research.json
+scored.json
+pipeline.csv

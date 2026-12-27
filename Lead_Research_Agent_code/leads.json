@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Priya Nair",
+    "contact_email": "priya@ridgewaycafe.example",
+    "company": "Ridgeway Cafe",
+    "domain": "ridgewaycafe.example",
+    "message": "We go through about 20 kg of espresso beans a month. Do you offer wholesale pricing?"
+  },
+  {
+    "id": 2,
+    "name": "Marco Bianchi",
+    "contact_email": "marco@bianchibakery.example",
+    "company": "Bianchi Bakery & Bar",
+    "domain": "bianchibakery.example",
+    "message": "Looking for a new espresso supplier for our bakeries."
+  },
+  {
+    "id": 3,
+    "name": "Hannah Cole",
+    "contact_email": "hannah@coleandco.example",
+    "company": "Cole & Co Coworking",
+    "domain": "coleandco.example",
+    "message": "Our members drink a lot of coffee. What do you offer for offices?"
+  },
+  {
+    "id": 4,
+    "name": "Tom Reyes",
+    "contact_email": "tom@tomscoffeecorner.example",
+    "company": "Tom's Coffee Corner",
+    "domain": "tomscoffeecorner.example",
+    "message": "Can you send me free samples to review on my blog?"
+  },
+  {
+    "id": 5,
+    "name": "Aisha Khan",
+    "contact_email": "aisha@larkspurhotels.example",
+    "company": "Larkspur Hotels",
+    "domain": "larkspurhotels.example",
+    "message": "Interested in coffee for our new hotel opening in March."
+  }
+]

@@ -6,7 +6,7 @@ job, with tested code and a human always in control.
 | # | Episode | What the agent does | Code |
 |---|---------|---------------------|------|
 | 1 | AI Inbox Agent | Sorts a support inbox, drafts replies with an order lookup tool, and waits for a human to approve | [AI_Inbox_Agent_code](AI_Inbox_Agent_code/) |
-| 2 | Lead Research Agent | *Coming soon* | |
+| 2 | Lead Research Agent | Researches sales leads with tools, scores them with rules in code, and drafts personal emails for the best ones | [Lead_Research_Agent_code](Lead_Research_Agent_code/) |
 | 3 | Invoice Extraction Agent | *Coming soon* | |
 | 4 | Meeting Notes Agent | *Coming soon* | |
 | 5 | Review Analysis Agent | *Coming soon* | |
