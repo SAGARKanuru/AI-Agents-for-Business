@@ -1,0 +1,18 @@
+{
+  "KC-1042": {
+    "status": "shipped",
+    "shipped_on": "2026-12-15",
+    "carrier": "TrackFast",
+    "tracking": "TF-88213",
+    "note": "delayed in transit, new estimate December 29"
+  },
+  "KC-1037": {
+    "status": "delivered",
+    "delivered_on": "2026-12-20",
+    "items": "Espresso Blend, 1 kg, espresso grind"
+  },
+  "KC-1051": {
+    "status": "processing",
+    "note": "not shipped yet, address can still be changed"
+  }
+}

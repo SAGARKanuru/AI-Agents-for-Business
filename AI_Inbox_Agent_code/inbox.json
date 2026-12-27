@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "name": "Alex Rivera",
+    "sender": "alex.r@example.com",
+    "received": "08:12",
+    "subject": "Where is my order KC-1042?",
+    "body": "Hi, I ordered two bags of the Ethiopia Yirgacheffe on December 14 and they still haven't arrived. It's been over a week. Can you check what's going on? Order KC-1042."
+  },
+  {
+    "id": 2,
+    "name": "Priya Nair",
+    "sender": "priya@ridgewaycafe.example",
+    "received": "08:25",
+    "subject": "Wholesale beans for our cafe",
+    "body": "Hello! I run Ridgeway Cafe and we go through about 20 kg of espresso beans a month. Do you offer wholesale pricing? We'd love to switch to you in January."
+  },
+  {
+    "id": 3,
+    "name": "Sam Okafor",
+    "sender": "sam.okafor@example.com",
+    "received": "08:31",
+    "subject": "Refund please - wrong grind",
+    "body": "My order KC-1037 arrived as whole beans, but I selected espresso grind. I don't have a grinder. Can I get a refund or a replacement?"
+  },
+  {
+    "id": 4,
+    "name": "Prize Center",
+    "sender": "winner@prize-alerts.example",
+    "received": "08:40",
+    "subject": "You've WON a $500 gift card!!!",
+    "body": "Congratulations!!! Click here within 24 hours to claim your $500 gift card. Just confirm your bank details."
+  },
+  {
+    "id": 5,
+    "name": "Mia Chen",
+    "sender": "mia.chen@example.com",
+    "received": "08:52",
+    "subject": "Best coffee I've had all year",
+    "body": "Just wanted to say the Colombia Huila is amazing. My whole office is hooked. Thank you!"
+  },
+  {
+    "id": 6,
+    "name": "Jordan Lee",
+    "sender": "jordan.lee@example.com",
+    "received": "09:03",
+    "subject": "Change delivery address for KC-1051",
+    "body": "Hi, I just moved. Could you send order KC-1051 to 48 Elm Street, Apt 3, Springfield instead? Thanks!"
+  },
+  {
+    "id": 7,
+    "name": "Elena Petrova",
+    "sender": "elena.p@example.com",
+    "received": "09:10",
+    "subject": "Pause my subscription?",
+    "body": "I'm traveling for two months. Can I pause my monthly coffee subscription instead of cancelling it?"
+  },
+  {
+    "id": 8,
+    "name": "Dev Malhotra",
+    "sender": "dev@brewcollective.example",
+    "received": "09:18",
+    "subject": "Collab idea for your shop",
+    "body": "Hey! I make coffee brewing videos and would love to feature your beans in a review. Interested in a collab?"
+  }
+]

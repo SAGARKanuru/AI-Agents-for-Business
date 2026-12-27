@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kettle &amp; Crate · Support inbox</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f4f5f7; color: #1f2430; }
+  header { display: flex; align-items: center; gap: 12px; padding: 14px 24px; background: #fff; border-bottom: 1px solid #e3e6eb; }
+  header .logo { width: 30px; height: 30px; border-radius: 8px; background: #8a5a35; color: #fff; display: grid; place-items: center; font-weight: 700; }
+  header h1 { font-size: 18px; margin: 0; }
+  header .count { margin-left: auto; color: #6b7280; font-size: 14px; }
+  main { display: grid; grid-template-columns: 460px 1fr; height: calc(100vh - 59px); }
+  #list { overflow-y: auto; background: #fff; border-right: 1px solid #e3e6eb; }
+  .row { padding: 12px 18px; border-bottom: 1px solid #eef0f3; cursor: pointer; }
+  .row:hover, .row.active { background: #f1f5ff; }
+  .row .top { display: flex; gap: 8px; align-items: center; font-size: 14px; }
+  .row .name { font-weight: 600; }
+  .row .time { margin-left: auto; color: #9aa1ad; font-size: 12px; }
+  .row .subject { font-size: 14px; margin-top: 3px; }
+  .row .summary { font-size: 13px; color: #6b7280; margin-top: 3px; }
+  .dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
+  .high { background: #ef4444; } .normal { background: #f59e0b; } .low { background: #9ca3af; }
+  .chip { font-size: 11px; padding: 2px 8px; border-radius: 999px; background: #eef2ff; color: #3730a3; }
+  .chip.spam { background: #f3f4f6; color: #6b7280; }
+  .status { font-size: 11px; padding: 2px 8px; border-radius: 999px; }
+  .status.draft { background: #fef3c7; color: #92400e; } .status.approved { background: #dcfce7; color: #166534; } .status.skipped { background: #f3f4f6; color: #6b7280; }
+  #detail { padding: 28px 36px; overflow-y: auto; }
+  #detail h2 { margin: 0 0 6px; font-size: 22px; }
+  #detail .meta { color: #6b7280; font-size: 14px; margin-bottom: 18px; }
+  .card { background: #fff; border: 1px solid #e3e6eb; border-radius: 10px; padding: 16px 18px; margin-bottom: 16px; white-space: pre-wrap; line-height: 1.5; }
+  .card h3 { margin: 0 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; color: #6b7280; }
+</style>
+</head>
+<body>
+<header><div class="logo">K</div><h1>Kettle &amp; Crate · Support inbox</h1><span class="count" id="count"></span></header>
+<main><div id="list"></div><div id="detail"><p style="color:#6b7280">Select an email.</p></div></main>
+<script>
+  // Shows triaged.json (after the agent runs) or inbox.json (before). Run: python -m http.server 8080
+  async function load() {
+    for (const file of ["triaged.json", "inbox.json"]) {
+      try { const r = await fetch(file, { cache: "no-store" }); if (r.ok) return r.json(); } catch (e) {}
+    }
+    return [];
+  }
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+  function show(email, row) {
+    document.querySelectorAll(".row").forEach(r => r.classList.remove("active")); row.classList.add("active");
+    const d = document.getElementById("detail"); d.replaceChildren();
+    d.append(el("h2", "", email.subject), el("div", "meta", `${email.name} <${email.sender}> · ${email.received}`));
+    const body = el("div", "card"); body.append(el("h3", "", "Email"), document.createTextNode(email.body)); d.append(body);
+    if (email.draft) {
+      const c = el("div", "card"); c.append(el("h3", "", `Draft reply · ${email.status}`), document.createTextNode(email.draft)); d.append(c);
+    }
+  }
+  load().then(emails => {
+    document.getElementById("count").textContent = `${emails.length} emails`;
+    const list = document.getElementById("list");
+    for (const email of emails) {
+      const row = el("div", "row"); const top = el("div", "top");
+      if (email.triage) top.append(el("span", "dot " + email.triage.urgency));
+      top.append(el("span", "name", email.name));
+      if (email.triage) top.append(el("span", "chip" + (email.triage.category === "spam" ? " spam" : ""), email.triage.category.replace("_", " ")));
+      if (email.status) top.append(el("span", "status " + email.status, email.status));
+      top.append(el("span", "time", email.received));
+      row.append(top, el("div", "subject", email.subject));
+      row.append(el("div", "summary", email.triage ? email.triage.summary : email.body.slice(0, 80) + "…"));
+      row.onclick = () => show(email, row); list.append(row);
+    }
+  });
+</script>
+</body>
+</html>
