@@ -1,0 +1,35 @@
+# AI Agents for Business
+
+Code for the **AI Agents for Business** series on YouTube. Every episode builds an AI agent for a real business
+job, with tested code and a human always in control.
+
+| # | Episode | What the agent does | Code |
+|---|---------|---------------------|------|
+| 1 | AI Inbox Agent | Sorts a support inbox, drafts replies with an order lookup tool, and waits for a human to approve | [AI_Inbox_Agent_code](AI_Inbox_Agent_code/) |
+| 2 | Lead Research Agent | *Coming soon* | |
+| 3 | Invoice Extraction Agent | *Coming soon* | |
+| 4 | Meeting Notes Agent | *Coming soon* | |
+| 5 | Review Analysis Agent | *Coming soon* | |
+| 6 | Booking Agent | *Coming soon* | |
+| 7 | Content Repurposing Agent | *Coming soon* | |
+| 8 | Data Analyst Agent | *Coming soon* | |
+| 9 | An AI Operations Team | *Coming soon* | |
+| 10 | Automate and Measure | *Coming soon* | |
+
+## Setup
+
+```bash
+python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+export OPENAI_API_KEY="sk-..."                        # never commit your key
+export MODEL="your-chat-model"
+```
+
+Then open an episode's folder and follow its README. The code works with any OpenAI-compatible API: set
+`OPENAI_BASE_URL` to use another provider.
+
+## Notes
+
+- The businesses, customers, emails and orders in this repo are fictional sample data.
+- Tested with Python 3.12, langchain 1.7 and langgraph 1.3. Model outputs vary, so your results may differ from the videos.
+- New to AI engineering? Start with the [AI Engineering Course](https://github.com/SAGARKanuru/AI-Engineering-Course).

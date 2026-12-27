@@ -1,0 +1,11 @@
+# secrets
+.env
+*.env
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# files the agents create when you run them
+triaged.json
+outbox.json
