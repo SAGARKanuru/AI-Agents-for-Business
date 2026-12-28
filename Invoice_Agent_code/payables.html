@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kettle &amp; Crate · Accounts payable</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f4f5f7; color: #1f2430; }
+  header { display: flex; align-items: center; gap: 12px; padding: 14px 24px; background: #fff; border-bottom: 1px solid #e3e6eb; }
+  header .logo { width: 30px; height: 30px; border-radius: 8px; background: #8a5a35; color: #fff; display: grid; place-items: center; font-weight: 700; }
+  header h1 { font-size: 18px; margin: 0; }
+  header .count { margin-left: auto; color: #6b7280; font-size: 14px; }
+  main { padding: 20px 24px; display: grid; grid-template-columns: 1fr auto; gap: 20px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e3e6eb; border-radius: 10px; overflow: hidden; }
+  th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .05em; color: #6b7280; padding: 12px 14px; border-bottom: 1px solid #e3e6eb; }
+  td { padding: 12px 14px; border-bottom: 1px solid #eef0f3; font-size: 14px; vertical-align: top; }
+  tr:hover td { background: #f8fafc; cursor: pointer; }
+  td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .flag { color: #b91c1c; font-size: 12px; margin-top: 4px; }
+  .pill { font-size: 12px; padding: 3px 9px; border-radius: 999px; font-weight: 600; white-space: nowrap; }
+  .ready { background: #dcfce7; color: #166534; } .approval { background: #fef3c7; color: #92400e; } .flagged { background: #fee2e2; color: #b91c1c; } .new { background: #f3f4f6; color: #6b7280; }
+  #detail { width: 440px; display: none; }
+  #detail iframe { width: 100%; height: 70vh; border: 1px solid #e3e6eb; border-radius: 10px; background: #fff; }
+  #detail ul { color: #b91c1c; }
+</style>
+</head>
+<body>
+<header><div class="logo">K</div><h1>Kettle &amp; Crate · Accounts payable</h1><span class="count" id="count"></span></header>
+<main>
+  <table><thead><tr><th>File</th><th>Vendor</th><th>Invoice</th><th>Due</th><th style="text-align:right">Total</th><th>Status</th></tr></thead><tbody id="rows"></tbody></table>
+  <div id="detail"></div>
+</main>
+<script>
+  // Shows checked.json (after checks.py). Run: python -m http.server 8080, then open /payables.html
+  const CLS = { "ready to pay": "ready", "needs approval": "approval", "flagged": "flagged" };
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
+  function money(x) { return x.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function show(inv) {
+    const d = document.getElementById("detail"); d.replaceChildren(); d.style.display = "block";
+    d.append(el("h3", "", `${inv.vendor} · ${inv.invoice_number}`));
+    if (inv.flags && inv.flags.length) { const ul = el("ul"); inv.flags.forEach(f => ul.append(el("li", "", f))); d.append(ul); }
+    const frame = document.createElement("iframe"); frame.src = "invoices/" + encodeURIComponent(inv.file); d.append(frame);
+  }
+  fetch("checked.json", { cache: "no-store" }).then(r => r.json()).then(invoices => {
+    document.getElementById("count").textContent = `${invoices.length} invoices`;
+    const rows = document.getElementById("rows");
+    for (const inv of invoices) {
+      const tr = document.createElement("tr");
+      const vendor = el("td", "", inv.vendor);
+      for (const f of inv.flags || []) vendor.append(el("div", "flag", "⚑ " + f));
+      const status = el("td"); status.append(el("span", "pill " + (CLS[inv.status] || "new"), inv.status));
+      tr.append(el("td", "", inv.file), vendor, el("td", "", inv.invoice_number), el("td", "", inv.due_date), el("td", "num", money(inv.total)), status);
+      tr.onclick = () => show(inv); rows.append(tr);
+    }
+  }).catch(() => { document.getElementById("rows").append(el("tr", "", "Run extract.py and checks.py first.")); });
+</script>
+</body>
+</html>

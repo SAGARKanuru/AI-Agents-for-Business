@@ -12,3 +12,6 @@ outbox.json
 research.json
 scored.json
 pipeline.csv
+extracted.json
+checked.json
+invoices.xlsx
