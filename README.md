@@ -9,7 +9,7 @@ job, with tested code and a human always in control.
 | 2 | Lead Research Agent | Researches sales leads with tools, scores them with rules in code, and drafts personal emails for the best ones | [Lead_Research_Agent_code](Lead_Research_Agent_code/) |
 | 3 | Invoice Extraction Agent | Turns PDF invoices into an Excel file, and flags duplicates, math errors and changed bank accounts | [Invoice_Agent_code](Invoice_Agent_code/) |
 | 4 | Meeting Notes Agent | Turns a transcript into decisions, owned tasks and follow-ups, with an exact quote behind every task | [Meeting_Notes_Agent_code](Meeting_Notes_Agent_code/) |
-| 5 | Review Analysis Agent | *Coming soon* | |
+| 5 | Review Analysis Agent | Tags 500 reviews with exact quotes, ranks complaints and spikes in Python, and answers questions with review IDs | [Review_Analysis_Agent_code](Review_Analysis_Agent_code/) |
 | 6 | Booking Agent | *Coming soon* | |
 | 7 | Content Repurposing Agent | *Coming soon* | |
 | 8 | Data Analyst Agent | *Coming soon* | |

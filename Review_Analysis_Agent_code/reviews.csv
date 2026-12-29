@@ -1,0 +1,501 @@
+id,date,stars,product,text
+R001,2026-10-01,1,Tasting kit,Long-time customer. It arrived three days after the promised date. Very frustrating.
+R002,2026-10-01,2,Ethiopia Guji,Long-time customer. Delivery was a week late.
+R003,2026-10-01,5,Ethiopia Guji,A bag went missing and support sorted it out the same day.
+R004,2026-10-01,5,Ethiopia Guji,Second order here. The Ethiopian beans taste like blueberries. Highly recommend.
+R005,2026-10-02,2,House blend,Ordered for the office. It took two weeks to ship. Not happy.
+R006,2026-10-02,3,Winter Solstice blend,It's a bit too expensive for 250 grams. Hope they fix this.
+R007,2026-10-02,4,Tasting kit,Subscriber since summer. The dark roast is perfect with milk. Will order again.
+R008,2026-10-03,5,Ethiopia Guji,First order. It's pricey but you get what you pay for.
+R009,2026-10-03,5,Winter Solstice blend,Best coffee I've had all year.
+R010,2026-10-03,5,Dark roast,First order. Smooth and chocolatey with no bitterness.
+R011,2026-10-04,3,Dark roast,Second order here. Shipping costs more than the coffee.
+R012,2026-10-05,2,Tasting kit,It's a bit too expensive for 250 grams. Not happy.
+R013,2026-10-06,4,Subscription,Second order here. Smooth and chocolatey with no bitterness. But cancelling the subscription is way too hard.
+R014,2026-10-06,4,Gift box,Second order here. The handwritten card was a nice touch. Mostly happy.
+R015,2026-10-06,1,House blend,It's hard to justify the price. Would not recommend right now.
+R016,2026-10-06,1,Ethiopia Guji,Bought this for my dad. It took 12 days to arrive. Would not recommend right now.
+R017,2026-10-06,5,Ethiopia Guji,Ordered for the office. The dark roast is perfect with milk.
+R018,2026-10-07,5,Winter Solstice blend,Bought this for my dad. Customer service was quick and kind. Will order again.
+R019,2026-10-07,5,House blend,Bought this for my dad. Worth every penny. Highly recommend.
+R020,2026-10-08,1,Dark roast,Second order here. It came pre-ground even though I picked whole bean. Very frustrating.
+R021,2026-10-09,1,Subscription,Subscriber since summer. There's no cancel button in my account. Would not recommend right now.
+R022,2026-10-09,2,Winter Solstice blend,I ordered whole bean and got ground coffee.
+R023,2026-10-09,3,Winter Solstice blend,Bought this for my dad. It arrived three days after the promised date. Mixed feelings.
+R024,2026-10-09,5,Gift box,The packaging is gorgeous. Will order again.
+R025,2026-10-09,4,House blend,Bought this for my dad. Fresh and full of flavor. Mostly happy.
+R026,2026-10-09,5,Ethiopia Guji,Subscriber since summer. Tastes way better than supermarket beans. Five stars.
+R027,2026-10-09,4,Winter Solstice blend,Long-time customer. Tastes way better than supermarket beans. Mostly happy.
+R028,2026-10-09,5,Ethiopia Guji,First order. The dark roast is perfect with milk.
+R029,2026-10-10,4,Tasting kit,It's pricey but you get what you pay for. Will order again.
+R030,2026-10-10,5,House blend,Long-time customer. The Ethiopian beans taste like blueberries. Will order again.
+R031,2026-10-10,5,Tasting kit,Third bag this year. Rich flavor every single morning.
+R032,2026-10-11,1,Subscription,Third bag this year. I had to email three times to cancel. Very frustrating.
+R033,2026-10-11,5,Ethiopia Guji,The coffee itself is excellent.
+R034,2026-10-12,3,Winter Solstice blend,Bought this for my dad. Smooth and chocolatey with no bitterness. But nobody answered my email. Hope they fix this.
+R035,2026-10-12,3,Winter Solstice blend,Subscriber since summer. Tracking didn't update for days. Mixed feelings.
+R036,2026-10-12,2,Gift box,Second order here. The box arrived crushed. Disappointed.
+R037,2026-10-12,3,Ethiopia Guji,Third bag this year. It's a bit too expensive for 250 grams. Hope they fix this.
+R038,2026-10-12,4,Winter Solstice blend,Third bag this year. The dark roast is perfect with milk. Will order again.
+R039,2026-10-12,4,Dark roast,Third bag this year. Smooth and chocolatey with no bitterness.
+R040,2026-10-12,5,Tasting kit,Second order here. Tastes way better than supermarket beans. Will order again.
+R041,2026-10-13,4,House blend,"Subscriber since summer. Fresh and full of flavor. However, I'm still waiting on my second bag. Will order again."
+R042,2026-10-13,5,Gift box,First order. It made a perfect birthday present. Five stars.
+R043,2026-10-13,5,Gift box,Bought this for my dad. The packaging is gorgeous. Five stars.
+R044,2026-10-14,4,House blend,Second order here. A bag went missing and support sorted it out the same day.
+R045,2026-10-14,5,Winter Solstice blend,First order. A bag went missing and support sorted it out the same day. Will order again.
+R046,2026-10-14,3,Tasting kit,Shipping costs more than the coffee. Hope they fix this.
+R047,2026-10-14,3,Tasting kit,Bought this for my dad. It's a bit too expensive for 250 grams. Mixed feelings.
+R048,2026-10-14,3,Ethiopia Guji,Second order here. The grind is too fine for my French press. Hope they fix this.
+R049,2026-10-15,1,Winter Solstice blend,I ordered whole bean and got ground coffee. Very frustrating.
+R050,2026-10-15,5,Ethiopia Guji,Long-time customer. Rich flavor every single morning. Highly recommend.
+R051,2026-10-16,5,Gift box,The gift box felt really special. Highly recommend.
+R052,2026-10-16,1,Winter Solstice blend,First order. The support chat never got back to me. Would not recommend right now.
+R053,2026-10-16,4,Ethiopia Guji,Bought this for my dad. The espresso blend makes a lovely crema.
+R054,2026-10-16,4,Tasting kit,Third bag this year. Tastes way better than supermarket beans. Mostly happy.
+R055,2026-10-16,5,Ethiopia Guji,Ordered for the office. The coffee itself is excellent. Five stars.
+R056,2026-10-17,5,House blend,Subscriber since summer. The Winter Solstice blend is fantastic. Five stars.
+R057,2026-10-17,5,House blend,Great balance and not too acidic. Will order again.
+R058,2026-10-17,5,House blend,Third bag this year. You can smell the fresh roast when you open the bag.
+R059,2026-10-18,4,Tasting kit,Second order here. Fresh and full of flavor. But tracking didn't update for days. Will order again.
+R060,2026-10-18,1,Subscription,I was charged again after I cancelled. Not ordering again.
+R061,2026-10-18,4,Winter Solstice blend,Gift for my sister. Rich flavor every single morning. Will order again.
+R062,2026-10-18,5,Ethiopia Guji,Ordered for the office. Tastes way better than supermarket beans.
+R063,2026-10-19,4,House blend,Subscriber since summer. The house blend is my new favorite.
+R064,2026-10-19,5,Winter Solstice blend,Long-time customer. The dark roast is perfect with milk.
+R065,2026-10-20,4,Dark roast,Subscriber since summer. The house blend is my new favorite. Shame that the grind is too fine for my French press. Will order again.
+R066,2026-10-20,5,Gift box,Subscriber since summer. It made a perfect birthday present. Five stars.
+R067,2026-10-20,2,Gift box,The new box feels thin and flimsy. Disappointed.
+R068,2026-10-20,5,Gift box,Ordered for the office. The gift box looks beautiful.
+R069,2026-10-20,1,Subscription,I can't find how to cancel my subscription. Not ordering again.
+R070,2026-10-21,5,Ethiopia Guji,Bought this for my dad. Best coffee I've had all year. Five stars.
+R071,2026-10-21,5,House blend,First order. My husband says it's the best coffee we've ordered.
+R072,2026-10-21,5,Winter Solstice blend,First order. The house blend is my new favorite. Highly recommend.
+R073,2026-10-22,3,Subscription,"Long-time customer. The espresso blend makes a lovely crema. However, I was charged again after I cancelled. Hope they fix this."
+R074,2026-10-22,5,House blend,Ordered for the office. The house blend is my new favorite.
+R075,2026-10-22,5,Ethiopia Guji,Ordered for the office. The dark roast is perfect with milk. Will order again.
+R076,2026-10-22,5,Winter Solstice blend,The decaf actually tastes like real coffee.
+R077,2026-10-23,4,Gift box,Long-time customer. The handwritten card was a nice touch. Mostly happy.
+R078,2026-10-23,1,Winter Solstice blend,Ordered for the office. It took 12 days to arrive. Very frustrating.
+R079,2026-10-23,1,Subscription,Third bag this year. There's no cancel button in my account. Not ordering again.
+R080,2026-10-23,5,Winter Solstice blend,Third bag this year. Great balance and not too acidic. Will order again.
+R081,2026-10-23,5,Tasting kit,The house blend is my new favorite. Will order again.
+R082,2026-10-23,4,Tasting kit,First order. Best coffee I've had all year.
+R083,2026-10-23,5,Dark roast,Rich flavor every single morning. Highly recommend.
+R084,2026-10-24,4,Gift box,"The espresso blend makes a lovely crema. However, the new box feels thin and flimsy. Mostly happy."
+R085,2026-10-24,4,Winter Solstice blend,Second order here. The Ethiopian beans taste like blueberries. Only problem: support took a week to reply.
+R086,2026-10-24,4,Dark roast,Subscriber since summer. Smooth and chocolatey with no bitterness. But tracking didn't update for days.
+R087,2026-10-24,4,Gift box,The tasting kit made a lovely gift. Will order again.
+R088,2026-10-24,4,Dark roast,Worth every penny. Mostly happy.
+R089,2026-10-25,3,Dark roast,Subscriber since summer. Great balance and not too acidic. But wrong grind size again.
+R090,2026-10-25,5,House blend,Third bag this year. A bag went missing and support sorted it out the same day. Five stars.
+R091,2026-10-25,5,Dark roast,Bought this for my dad. You can smell the fresh roast when you open the bag. Highly recommend.
+R092,2026-10-25,5,Winter Solstice blend,Gift for my sister. My husband says it's the best coffee we've ordered. Will order again.
+R093,2026-10-25,5,Winter Solstice blend,Bought this for my dad. The house blend is my new favorite. Will order again.
+R094,2026-10-26,5,Winter Solstice blend,Ordered for the office. They replaced it without any fuss. Five stars.
+R095,2026-10-26,3,Ethiopia Guji,It took two weeks to ship. Mixed feelings.
+R096,2026-10-26,5,Ethiopia Guji,The house blend is my new favorite.
+R097,2026-10-26,5,Ethiopia Guji,First order. Tastes way better than supermarket beans. Will order again.
+R098,2026-10-26,5,House blend,First order. Best coffee I've had all year. Will order again.
+R099,2026-10-27,1,Winter Solstice blend,Third bag this year. I ordered whole bean and got ground coffee. Very frustrating.
+R100,2026-10-27,5,Ethiopia Guji,Ordered for the office. You can smell the fresh roast when you open the bag.
+R101,2026-10-27,5,Ethiopia Guji,Long-time customer. The espresso blend makes a lovely crema.
+R102,2026-10-28,5,Gift box,Gift for my sister. It made a perfect birthday present.
+R103,2026-10-28,3,Gift box,"Ordered for the office. Best coffee I've had all year. Sadly, the tin inside was dented. Mixed feelings."
+R104,2026-10-28,5,Tasting kit,Long-time customer. Worth every penny.
+R105,2026-10-28,4,Subscription,Third bag this year. You can smell the fresh roast when you open the bag. Only problem: I can't find how to cancel my subscription.
+R106,2026-10-28,1,House blend,Second order here. It's hard to justify the price. Not ordering again.
+R107,2026-10-28,2,Dark roast,Second order here. It arrived three days after the promised date. Disappointed.
+R108,2026-10-30,3,Subscription,Long-time customer. Best coffee I've had all year. Only problem: I had to email three times to cancel.
+R109,2026-10-30,4,Subscription,Long-time customer. Rich flavor every single morning. Shame that there's no cancel button in my account. Mostly happy.
+R110,2026-10-30,5,Gift box,It made a perfect birthday present. Highly recommend.
+R111,2026-10-31,3,Dark roast,Subscriber since summer. It arrived three days after the promised date. Mixed feelings.
+R112,2026-10-31,2,Tasting kit,Ordered for the office. It took 12 days to arrive. Not happy.
+R113,2026-10-31,5,Gift box,Gift for my sister. The handwritten card was a nice touch. Five stars.
+R114,2026-10-31,5,Tasting kit,Smooth and chocolatey with no bitterness. Will order again.
+R115,2026-10-31,4,Tasting kit,Long-time customer. Rich flavor every single morning. Will order again.
+R116,2026-11-01,2,Ethiopia Guji,Ordered for the office. It took 12 days to arrive. Disappointed.
+R117,2026-11-01,5,Gift box,Third bag this year. The handwritten card was a nice touch.
+R118,2026-11-01,2,Gift box,The gift box was squashed on one corner. Disappointed.
+R119,2026-11-01,4,Ethiopia Guji,Third bag this year. It's pricey but you get what you pay for. Mostly happy.
+R120,2026-11-01,5,Gift box,The tasting kit made a lovely gift. Highly recommend.
+R121,2026-11-01,5,Winter Solstice blend,First order. My husband says it's the best coffee we've ordered. Five stars.
+R122,2026-11-02,4,Gift box,The gift box looks beautiful.
+R123,2026-11-02,4,Tasting kit,Ordered for the office. The coffee itself is excellent. Only problem: it came pre-ground even though I picked whole bean. Mostly happy.
+R124,2026-11-02,2,House blend,Ordered for the office. Tracking didn't update for days. Not happy.
+R125,2026-11-02,1,Tasting kit,Third bag this year. It came pre-ground even though I picked whole bean. Very frustrating.
+R126,2026-11-02,5,Dark roast,The coffee itself is excellent. Five stars.
+R127,2026-11-02,4,House blend,The Winter Solstice blend is fantastic. Mostly happy.
+R128,2026-11-03,1,Subscription,I had to email three times to cancel. Not ordering again.
+R129,2026-11-03,4,Ethiopia Guji,Long-time customer. You can smell the fresh roast when you open the bag. Will order again.
+R130,2026-11-04,4,Winter Solstice blend,"Second order here. Tastes way better than supermarket beans. Sadly, I ordered whole bean and got ground coffee. Mostly happy."
+R131,2026-11-04,4,House blend,Ordered for the office. The house blend is my new favorite. Only problem: shipping was really slow.
+R132,2026-11-04,1,Dark roast,Bought this for my dad. The support chat never got back to me. Not ordering again.
+R133,2026-11-04,4,Gift box,Long-time customer. The tasting kit made a lovely gift. Mostly happy.
+R134,2026-11-05,5,Gift box,Third bag this year. The gift box looks beautiful. Will order again.
+R135,2026-11-05,3,Winter Solstice blend,The grind is too fine for my French press.
+R136,2026-11-05,2,Tasting kit,Shipping costs more than the coffee. Not happy.
+R137,2026-11-05,4,Gift box,Gift for my sister. The packaging is gorgeous.
+R138,2026-11-05,1,Subscription,Cancelling the subscription is way too hard. Would not recommend right now.
+R139,2026-11-06,4,Dark roast,Gift for my sister. Fresh and full of flavor. Shame that it took two weeks to ship. Mostly happy.
+R140,2026-11-06,4,House blend,Gift for my sister. The dark roast is perfect with milk. But the grind is too fine for my French press. Mostly happy.
+R141,2026-11-06,1,Subscription,Bought this for my dad. I can't find how to cancel my subscription. Would not recommend right now.
+R142,2026-11-06,5,House blend,Best coffee I've had all year. Five stars.
+R143,2026-11-06,5,Winter Solstice blend,You can smell the fresh roast when you open the bag.
+R144,2026-11-06,5,House blend,Subscriber since summer. Rich flavor every single morning.
+R145,2026-11-06,5,House blend,Subscriber since summer. Fresh and full of flavor. Five stars.
+R146,2026-11-06,4,Tasting kit,Gift for my sister. Smooth and chocolatey with no bitterness. Will order again.
+R147,2026-11-06,5,House blend,Gift for my sister. The Winter Solstice blend is fantastic.
+R148,2026-11-07,2,Tasting kit,I'm still waiting on my second bag. Not happy.
+R149,2026-11-07,4,Dark roast,Long-time customer. Fresh and full of flavor. Mostly happy.
+R150,2026-11-08,3,Ethiopia Guji,Second order here. It took two weeks to ship. Hope they fix this.
+R151,2026-11-08,5,Gift box,Long-time customer. The tasting kit made a lovely gift. Will order again.
+R152,2026-11-08,5,Dark roast,Bought this for my dad. The Ethiopian beans taste like blueberries. Will order again.
+R153,2026-11-08,5,House blend,You can smell the fresh roast when you open the bag. Highly recommend.
+R154,2026-11-09,5,Gift box,Subscriber since summer. The gift box looks beautiful. Will order again.
+R155,2026-11-09,5,Ethiopia Guji,Third bag this year. The house blend is my new favorite.
+R156,2026-11-10,5,Gift box,It made a perfect birthday present.
+R157,2026-11-10,4,Subscription,Gift for my sister. My husband says it's the best coffee we've ordered. Only problem: there's no cancel button in my account.
+R158,2026-11-10,1,Subscription,Third bag this year. Cancelling the subscription is way too hard. Very frustrating.
+R159,2026-11-10,4,Gift box,Subscriber since summer. My mom loved the gift box. Mostly happy.
+R160,2026-11-10,5,Ethiopia Guji,Second order here. Great value for the quality.
+R161,2026-11-10,5,Gift box,Third bag this year. The gift box looks beautiful.
+R162,2026-11-10,5,Gift box,Long-time customer. My mom loved the gift box.
+R163,2026-11-10,5,Tasting kit,My husband says it's the best coffee we've ordered. Highly recommend.
+R164,2026-11-10,5,Ethiopia Guji,Bought this for my dad. Smooth and chocolatey with no bitterness. Will order again.
+R165,2026-11-11,4,Winter Solstice blend,The espresso blend makes a lovely crema. But the support chat never got back to me. Mostly happy.
+R166,2026-11-11,1,Subscription,Gift for my sister. I can't find how to cancel my subscription. Not ordering again.
+R167,2026-11-11,5,Gift box,Gift for my sister. The packaging is gorgeous. Highly recommend.
+R168,2026-11-12,4,Tasting kit,First order. Smooth and chocolatey with no bitterness. Mostly happy.
+R169,2026-11-12,5,Ethiopia Guji,The Ethiopian beans taste like blueberries.
+R170,2026-11-12,5,Winter Solstice blend,Bought this for my dad. Best coffee I've had all year.
+R171,2026-11-13,2,Winter Solstice blend,Bought this for my dad. Support took a week to reply.
+R172,2026-11-13,2,Ethiopia Guji,It arrived three days after the promised date. Disappointed.
+R173,2026-11-14,4,House blend,"The Winter Solstice blend is fantastic. However, I'm still waiting on my second bag. Mostly happy."
+R174,2026-11-14,4,Dark roast,Gift for my sister. Tastes way better than supermarket beans. Only problem: wrong grind size again. Mostly happy.
+R175,2026-11-14,1,Tasting kit,Third bag this year. Tracking didn't update for days. Not ordering again.
+R176,2026-11-14,5,Gift box,Ordered for the office. The packaging is gorgeous.
+R177,2026-11-14,4,Winter Solstice blend,Tastes way better than supermarket beans. Will order again.
+R178,2026-11-15,5,Gift box,The packaging is gorgeous. Highly recommend.
+R179,2026-11-15,2,Dark roast,Subscriber since summer. It took two weeks to ship.
+R180,2026-11-15,5,House blend,Worth every penny.
+R181,2026-11-15,1,Dark roast,Ordered for the office. Prices went up again. Would not recommend right now.
+R182,2026-11-15,5,Ethiopia Guji,Fresh and full of flavor. Will order again.
+R183,2026-11-15,5,House blend,First order. The espresso blend makes a lovely crema.
+R184,2026-11-16,4,Gift box,Gift for my sister. The gift box looks beautiful.
+R185,2026-11-16,5,Gift box,Third bag this year. My mom loved the gift box.
+R186,2026-11-16,4,Gift box,Gift for my sister. The tasting kit made a lovely gift. Mostly happy.
+R187,2026-11-16,1,Tasting kit,It came pre-ground even though I picked whole bean. Very frustrating.
+R188,2026-11-16,5,Ethiopia Guji,My husband says it's the best coffee we've ordered.
+R189,2026-11-16,5,Tasting kit,Long-time customer. My husband says it's the best coffee we've ordered. Will order again.
+R190,2026-11-17,3,Gift box,You can smell the fresh roast when you open the bag. Only problem: the new box feels thin and flimsy. Mixed feelings.
+R191,2026-11-17,2,House blend,First order. It's hard to justify the price. Not happy.
+R192,2026-11-17,5,Ethiopia Guji,Long-time customer. You can smell the fresh roast when you open the bag.
+R193,2026-11-17,5,Tasting kit,Ordered for the office. Rich flavor every single morning. Five stars.
+R194,2026-11-17,4,Tasting kit,Tastes way better than supermarket beans.
+R195,2026-11-18,2,Tasting kit,Second order here. Nobody answered my email.
+R196,2026-11-18,4,Dark roast,Ordered for the office. The Ethiopian beans taste like blueberries. Mostly happy.
+R197,2026-11-19,5,Winter Solstice blend,Third bag this year. Customer service was quick and kind. Highly recommend.
+R198,2026-11-19,2,House blend,Ordered for the office. Tracking didn't update for days. Disappointed.
+R199,2026-11-19,5,Dark roast,First order. Great balance and not too acidic.
+R200,2026-11-19,5,Tasting kit,Second order here. Fresh and full of flavor. Highly recommend.
+R201,2026-11-20,5,Winter Solstice blend,Customer service was quick and kind. Five stars.
+R202,2026-11-20,2,House blend,First order. It took two weeks to ship. Disappointed.
+R203,2026-11-20,5,Gift box,First order. The gift box felt really special. Will order again.
+R204,2026-11-20,2,Tasting kit,Second order here. It's hard to justify the price.
+R205,2026-11-20,5,House blend,First order. The coffee itself is excellent.
+R206,2026-11-20,5,Tasting kit,Third bag this year. The coffee itself is excellent. Five stars.
+R207,2026-11-20,5,House blend,The Winter Solstice blend is fantastic.
+R208,2026-11-21,1,Ethiopia Guji,Second order here. I ordered whole bean and got ground coffee. Very frustrating.
+R209,2026-11-21,1,Subscription,Ordered for the office. I had to email three times to cancel. Very frustrating.
+R210,2026-11-21,5,Dark roast,Ordered for the office. Customer service was quick and kind. Highly recommend.
+R211,2026-11-21,2,Gift box,Bought this for my dad. It looked like someone sat on the box. Disappointed.
+R212,2026-11-21,5,Tasting kit,Ordered for the office. They replaced it without any fuss. Highly recommend.
+R213,2026-11-21,5,House blend,Ordered for the office. Smooth and chocolatey with no bitterness.
+R214,2026-11-21,5,Winter Solstice blend,Ordered for the office. The Ethiopian beans taste like blueberries. Highly recommend.
+R215,2026-11-22,5,Gift box,Second order here. My mom loved the gift box.
+R216,2026-11-22,1,Subscription,Second order here. Cancelling the subscription is way too hard. Very frustrating.
+R217,2026-11-22,5,Winter Solstice blend,Second order here. The coffee itself is excellent. Five stars.
+R218,2026-11-22,4,Ethiopia Guji,Second order here. The dark roast is perfect with milk.
+R219,2026-11-23,5,House blend,They replaced it without any fuss.
+R220,2026-11-23,4,Winter Solstice blend,Third bag this year. They replaced it without any fuss. Mostly happy.
+R221,2026-11-23,2,Dark roast,Ordered for the office. I'm still waiting on my second bag. Disappointed.
+R222,2026-11-23,1,Subscription,First order. I can't find how to cancel my subscription. Would not recommend right now.
+R223,2026-11-23,2,Gift box,Ordered for the office. The box was ruined so I couldn't give it as a gift. Not happy.
+R224,2026-11-23,5,Tasting kit,Subscriber since summer. The espresso blend makes a lovely crema. Highly recommend.
+R225,2026-11-23,5,Winter Solstice blend,Great balance and not too acidic.
+R226,2026-11-23,5,House blend,Second order here. The decaf actually tastes like real coffee. Highly recommend.
+R227,2026-11-24,3,Gift box,First order. The box was torn open when it arrived. Hope they fix this.
+R228,2026-11-24,1,Subscription,First order. I was charged again after I cancelled. Not ordering again.
+R229,2026-11-24,5,Ethiopia Guji,Subscriber since summer. The Ethiopian beans taste like blueberries.
+R230,2026-11-24,4,House blend,Subscriber since summer. Best coffee I've had all year.
+R231,2026-11-25,3,Dark roast,Subscriber since summer. You can smell the fresh roast when you open the bag. Shame that it's hard to justify the price. Mixed feelings.
+R232,2026-11-25,5,Ethiopia Guji,Third bag this year. The Winter Solstice blend is fantastic. Highly recommend.
+R233,2026-11-25,5,Dark roast,Bought this for my dad. The decaf actually tastes like real coffee.
+R234,2026-11-26,5,Gift box,Subscriber since summer. The gift box felt really special. Five stars.
+R235,2026-11-26,1,Gift box,First order. The box was crushed and a bag had split. Would not recommend right now.
+R236,2026-11-26,1,Subscription,Gift for my sister. There's no cancel button in my account. Very frustrating.
+R237,2026-11-27,4,Tasting kit,Gift for my sister. It's pricey but you get what you pay for.
+R238,2026-11-27,2,House blend,Second order here. The support chat never got back to me. Disappointed.
+R239,2026-11-27,1,Gift box,The tin inside was dented. Very frustrating.
+R240,2026-11-27,3,Winter Solstice blend,Third bag this year. I'm still waiting on my second bag. Mixed feelings.
+R241,2026-11-27,1,Gift box,Gift for my sister. The tin inside was dented. Not ordering again.
+R242,2026-11-27,5,Winter Solstice blend,The dark roast is perfect with milk. Will order again.
+R243,2026-11-27,4,Winter Solstice blend,Gift for my sister. The coffee itself is excellent. Will order again.
+R244,2026-11-28,4,Dark roast,Third bag this year. Fresh and full of flavor. Only problem: it's a bit too expensive for 250 grams. Mostly happy.
+R245,2026-11-28,2,Dark roast,Prices went up again. Disappointed.
+R246,2026-11-28,5,Ethiopia Guji,Third bag this year. The Ethiopian beans taste like blueberries. Highly recommend.
+R247,2026-11-28,5,Tasting kit,Long-time customer. Rich flavor every single morning. Five stars.
+R248,2026-11-29,4,Ethiopia Guji,Gift for my sister. Worth every penny. Will order again.
+R249,2026-11-29,5,Tasting kit,Second order here. You can smell the fresh roast when you open the bag. Highly recommend.
+R250,2026-11-30,2,Ethiopia Guji,First order. Shipping costs more than the coffee. Not happy.
+R251,2026-11-30,2,Dark roast,First order. It took two weeks to ship. Not happy.
+R252,2026-11-30,5,Gift box,The packaging is gorgeous.
+R253,2026-11-30,2,Gift box,The box was ruined so I couldn't give it as a gift. Not happy.
+R254,2026-11-30,5,Ethiopia Guji,The espresso blend makes a lovely crema.
+R255,2026-11-30,5,Ethiopia Guji,Third bag this year. Fresh and full of flavor. Five stars.
+R256,2026-11-30,4,Winter Solstice blend,Subscriber since summer. Tastes way better than supermarket beans. Will order again.
+R257,2026-11-30,4,Winter Solstice blend,Rich flavor every single morning. Will order again.
+R258,2026-12-01,5,Gift box,Third bag this year. It made a perfect birthday present.
+R259,2026-12-01,5,Gift box,Bought this for my dad. My mom loved the gift box.
+R260,2026-12-01,4,Gift box,Third bag this year. The packaging is gorgeous. Will order again.
+R261,2026-12-01,4,Gift box,First order. The packaging is gorgeous. Mostly happy.
+R262,2026-12-01,5,Winter Solstice blend,Second order here. Fresh and full of flavor.
+R263,2026-12-02,5,Gift box,Long-time customer. The gift box looks beautiful.
+R264,2026-12-02,4,Gift box,Third bag this year. The tasting kit made a lovely gift. Will order again.
+R265,2026-12-02,1,Subscription,Second order here. I was charged again after I cancelled. Would not recommend right now.
+R266,2026-12-02,1,Dark roast,I'm still waiting on my second bag. Would not recommend right now.
+R267,2026-12-02,4,Tasting kit,You can smell the fresh roast when you open the bag. Mostly happy.
+R268,2026-12-03,1,Subscription,Third bag this year. I was charged again after I cancelled. Would not recommend right now.
+R269,2026-12-03,3,House blend,First order. Tracking didn't update for days. Hope they fix this.
+R270,2026-12-03,4,Winter Solstice blend,Gift for my sister. The coffee itself is excellent.
+R271,2026-12-03,5,Dark roast,Ordered for the office. Rich flavor every single morning.
+R272,2026-12-04,4,Gift box,It made a perfect birthday present. Mostly happy.
+R273,2026-12-04,5,Gift box,Long-time customer. The packaging is gorgeous. Five stars.
+R274,2026-12-04,5,Dark roast,Subscriber since summer. The Winter Solstice blend is fantastic.
+R275,2026-12-04,5,Winter Solstice blend,Bought this for my dad. Smooth and chocolatey with no bitterness. Five stars.
+R276,2026-12-05,3,Tasting kit,"Gift for my sister. Fresh and full of flavor. Sadly, it came pre-ground even though I picked whole bean. Mixed feelings."
+R277,2026-12-05,5,Gift box,Gift for my sister. The tasting kit made a lovely gift. Five stars.
+R278,2026-12-05,5,Gift box,Gift for my sister. The gift box felt really special. Will order again.
+R279,2026-12-05,5,Gift box,Ordered for the office. It made a perfect birthday present. Five stars.
+R280,2026-12-05,2,Ethiopia Guji,Long-time customer. I ordered whole bean and got ground coffee.
+R281,2026-12-05,1,Ethiopia Guji,Bought this for my dad. Wrong grind size again. Very frustrating.
+R282,2026-12-05,4,Ethiopia Guji,Bought this for my dad. The decaf actually tastes like real coffee. Mostly happy.
+R283,2026-12-05,4,House blend,Second order here. You can smell the fresh roast when you open the bag. Mostly happy.
+R284,2026-12-06,4,House blend,Fresh and full of flavor. But I'm still waiting on my second bag. Will order again.
+R285,2026-12-06,3,Tasting kit,Third bag this year. The support chat never got back to me. Mixed feelings.
+R286,2026-12-06,1,Subscription,Subscriber since summer. I can't find how to cancel my subscription. Would not recommend right now.
+R287,2026-12-06,5,Dark roast,Subscriber since summer. My husband says it's the best coffee we've ordered. Will order again.
+R288,2026-12-07,3,Tasting kit,Bought this for my dad. The Winter Solstice blend is fantastic. Only problem: it arrived three days after the promised date. Hope they fix this.
+R289,2026-12-07,2,Ethiopia Guji,First order. Tracking didn't update for days. Disappointed.
+R290,2026-12-07,2,Ethiopia Guji,The grind is too fine for my French press. Disappointed.
+R291,2026-12-07,5,Ethiopia Guji,Long-time customer. The Ethiopian beans taste like blueberries.
+R292,2026-12-07,5,Dark roast,First order. Rich flavor every single morning. Five stars.
+R293,2026-12-08,4,Gift box,Long-time customer. It made a perfect birthday present. Will order again.
+R294,2026-12-08,5,Gift box,Subscriber since summer. The packaging is gorgeous.
+R295,2026-12-08,4,Gift box,Fresh and full of flavor. Shame that the box was torn open when it arrived. Mostly happy.
+R296,2026-12-08,2,Gift box,The box was crushed and a bag had split. Disappointed.
+R297,2026-12-08,1,Gift box,Long-time customer. The tin inside was dented. Not ordering again.
+R298,2026-12-08,2,Gift box,The corners were all bent. Not happy.
+R299,2026-12-08,2,Gift box,Subscriber since summer. The box was ruined so I couldn't give it as a gift.
+R300,2026-12-08,5,House blend,Third bag this year. The espresso blend makes a lovely crema. Five stars.
+R301,2026-12-08,5,Dark roast,First order. The house blend is my new favorite. Five stars.
+R302,2026-12-09,2,Tasting kit,It's hard to justify the price.
+R303,2026-12-09,5,Gift box,Bought this for my dad. The handwritten card was a nice touch. Highly recommend.
+R304,2026-12-09,5,Gift box,First order. The packaging is gorgeous. Will order again.
+R305,2026-12-09,1,Winter Solstice blend,It took two weeks to ship. Not ordering again.
+R306,2026-12-09,3,Gift box,Long-time customer. The box was crushed and a bag had split. Mixed feelings.
+R307,2026-12-09,5,Gift box,Long-time customer. It made a perfect birthday present.
+R308,2026-12-09,5,Winter Solstice blend,Gift for my sister. The Ethiopian beans taste like blueberries. Five stars.
+R309,2026-12-10,5,Gift box,The handwritten card was a nice touch.
+R310,2026-12-10,5,Gift box,Gift for my sister. The gift box looks beautiful. Will order again.
+R311,2026-12-10,4,Gift box,My mom loved the gift box.
+R312,2026-12-10,1,Gift box,Ordered for the office. The box arrived crushed. Not ordering again.
+R313,2026-12-10,2,Tasting kit,Ordered for the office. Shipping costs more than the coffee.
+R314,2026-12-10,3,House blend,First order. Shipping was really slow. Hope they fix this.
+R315,2026-12-10,1,Subscription,Bought this for my dad. Cancelling the subscription is way too hard. Not ordering again.
+R316,2026-12-10,3,Gift box,The box was crushed and a bag had split. Mixed feelings.
+R317,2026-12-10,5,Gift box,Subscriber since summer. My mom loved the gift box. Will order again.
+R318,2026-12-10,5,Gift box,Bought this for my dad. The packaging is gorgeous.
+R319,2026-12-10,4,Ethiopia Guji,Second order here. Great balance and not too acidic.
+R320,2026-12-10,4,Winter Solstice blend,Great balance and not too acidic. Mostly happy.
+R321,2026-12-11,3,Dark roast,Long-time customer. The decaf actually tastes like real coffee. But I'm still waiting on my second bag. Mixed feelings.
+R322,2026-12-11,4,Tasting kit,Long-time customer. Great balance and not too acidic. Only problem: nobody answered my email. Mostly happy.
+R323,2026-12-11,4,Winter Solstice blend,Best coffee I've had all year. Only problem: prices went up again. Will order again.
+R324,2026-12-11,1,Gift box,Long-time customer. The gift box was squashed on one corner. Not ordering again.
+R325,2026-12-11,1,Gift box,Second order here. The tin inside was dented. Very frustrating.
+R326,2026-12-11,5,Gift box,Subscriber since summer. The packaging is gorgeous. Five stars.
+R327,2026-12-11,5,Winter Solstice blend,Second order here. The dark roast is perfect with milk. Five stars.
+R328,2026-12-11,5,Tasting kit,The dark roast is perfect with milk. Five stars.
+R329,2026-12-11,5,Ethiopia Guji,The espresso blend makes a lovely crema. Will order again.
+R330,2026-12-11,5,Tasting kit,Gift for my sister. Fresh and full of flavor.
+R331,2026-12-12,3,Subscription,Long-time customer. Best coffee I've had all year. Shame that there's no cancel button in my account.
+R332,2026-12-12,5,Gift box,Ordered for the office. My mom loved the gift box. Will order again.
+R333,2026-12-12,2,Gift box,The box arrived crushed. Not happy.
+R334,2026-12-12,1,Gift box,Third bag this year. The new box feels thin and flimsy. Would not recommend right now.
+R335,2026-12-12,4,Gift box,The tasting kit made a lovely gift. Mostly happy.
+R336,2026-12-12,3,Gift box,Bought this for my dad. The lid was caved in. Hope they fix this.
+R337,2026-12-12,1,Ethiopia Guji,Second order here. It took 12 days to arrive. Very frustrating.
+R338,2026-12-12,2,Tasting kit,Bought this for my dad. Tracking didn't update for days.
+R339,2026-12-12,2,House blend,Second order here. Shipping was really slow. Not happy.
+R340,2026-12-12,5,Dark roast,Second order here. The Ethiopian beans taste like blueberries. Will order again.
+R341,2026-12-12,5,House blend,Bought this for my dad. The decaf actually tastes like real coffee. Highly recommend.
+R342,2026-12-12,5,Ethiopia Guji,Gift for my sister. The house blend is my new favorite. Five stars.
+R343,2026-12-12,5,Dark roast,Long-time customer. The Winter Solstice blend is fantastic.
+R344,2026-12-13,3,Gift box,"Gift for my sister. Rich flavor every single morning. Sadly, the box was torn open when it arrived. Hope they fix this."
+R345,2026-12-13,4,Gift box,"Bought this for my dad. Best coffee I've had all year. Sadly, the box was ruined so I couldn't give it as a gift."
+R346,2026-12-13,4,Tasting kit,Second order here. Customer service was quick and kind. Mostly happy.
+R347,2026-12-13,3,Ethiopia Guji,"Third bag this year. Fresh and full of flavor. However, the grind is too fine for my French press. Hope they fix this."
+R348,2026-12-13,5,Tasting kit,Long-time customer. They replaced it without any fuss. Five stars.
+R349,2026-12-13,1,Subscription,I can't find how to cancel my subscription. Very frustrating.
+R350,2026-12-13,3,Gift box,Second order here. The corners were all bent.
+R351,2026-12-13,1,Gift box,Gift for my sister. The gift box was squashed on one corner. Not ordering again.
+R352,2026-12-13,2,Gift box,Third bag this year. The box was crushed and a bag had split.
+R353,2026-12-13,1,Gift box,Bought this for my dad. The box was crushed and a bag had split. Very frustrating.
+R354,2026-12-13,4,Gift box,Subscriber since summer. The handwritten card was a nice touch. Mostly happy.
+R355,2026-12-13,2,Gift box,Long-time customer. The gift box was squashed on one corner.
+R356,2026-12-13,2,Gift box,Subscriber since summer. The new box feels thin and flimsy. Disappointed.
+R357,2026-12-13,5,Ethiopia Guji,The coffee itself is excellent. Highly recommend.
+R358,2026-12-13,5,House blend,Third bag this year. You can smell the fresh roast when you open the bag. Highly recommend.
+R359,2026-12-13,5,House blend,Best coffee I've had all year. Highly recommend.
+R360,2026-12-14,3,Gift box,"The house blend is my new favorite. Sadly, the gift box was squashed on one corner."
+R361,2026-12-14,1,Gift box,The box was crushed and a bag had split. Not ordering again.
+R362,2026-12-14,2,Winter Solstice blend,Long-time customer. Wrong grind size again. Disappointed.
+R363,2026-12-14,2,Gift box,Subscriber since summer. It looked like someone sat on the box. Disappointed.
+R364,2026-12-14,2,Gift box,Long-time customer. It looked like someone sat on the box. Not happy.
+R365,2026-12-14,2,Gift box,Ordered for the office. The tin inside was dented. Disappointed.
+R366,2026-12-14,2,Ethiopia Guji,Third bag this year. It took two weeks to ship. Not happy.
+R367,2026-12-14,2,Gift box,Gift for my sister. It looked like someone sat on the box. Disappointed.
+R368,2026-12-14,4,Ethiopia Guji,Ordered for the office. You can smell the fresh roast when you open the bag. Will order again.
+R369,2026-12-14,5,Winter Solstice blend,Long-time customer. My husband says it's the best coffee we've ordered.
+R370,2026-12-14,4,Dark roast,The espresso blend makes a lovely crema. Mostly happy.
+R371,2026-12-14,5,Tasting kit,Rich flavor every single morning.
+R372,2026-12-14,5,Ethiopia Guji,Long-time customer. Great balance and not too acidic. Highly recommend.
+R373,2026-12-14,5,Dark roast,Long-time customer. Smooth and chocolatey with no bitterness.
+R374,2026-12-15,4,Gift box,"The Winter Solstice blend is fantastic. Sadly, the box was torn open when it arrived."
+R375,2026-12-15,5,Gift box,Ordered for the office. The gift box felt really special. Highly recommend.
+R376,2026-12-15,2,Ethiopia Guji,Third bag this year. Shipping was really slow.
+R377,2026-12-15,2,Tasting kit,Subscriber since summer. Shipping costs more than the coffee. Disappointed.
+R378,2026-12-15,2,Gift box,Subscriber since summer. The lid was caved in.
+R379,2026-12-15,2,Gift box,The box arrived crushed.
+R380,2026-12-15,5,Gift box,Ordered for the office. The gift box felt really special. Five stars.
+R381,2026-12-15,5,Dark roast,Second order here. The Winter Solstice blend is fantastic.
+R382,2026-12-15,5,Ethiopia Guji,The dark roast is perfect with milk.
+R383,2026-12-16,5,Ethiopia Guji,Gift for my sister. They replaced it without any fuss. Five stars.
+R384,2026-12-16,4,Ethiopia Guji,Great balance and not too acidic. But it arrived three days after the promised date. Mostly happy.
+R385,2026-12-16,5,Gift box,The handwritten card was a nice touch. Will order again.
+R386,2026-12-16,5,Gift box,Long-time customer. The gift box looks beautiful. Highly recommend.
+R387,2026-12-16,3,Gift box,Second order here. It looked like someone sat on the box. Hope they fix this.
+R388,2026-12-16,3,Tasting kit,Gift for my sister. It's hard to justify the price. Hope they fix this.
+R389,2026-12-16,4,Gift box,First order. The gift box felt really special.
+R390,2026-12-16,4,Winter Solstice blend,Customer service was quick and kind. Will order again.
+R391,2026-12-16,5,Gift box,Bought this for my dad. The handwritten card was a nice touch.
+R392,2026-12-16,5,Gift box,Gift for my sister. The tasting kit made a lovely gift.
+R393,2026-12-16,2,Dark roast,Gift for my sister. Support took a week to reply. Not happy.
+R394,2026-12-16,2,Tasting kit,Bought this for my dad. It's hard to justify the price. Disappointed.
+R395,2026-12-16,2,Gift box,Bought this for my dad. The lid was caved in. Disappointed.
+R396,2026-12-16,5,Dark roast,First order. Rich flavor every single morning. Highly recommend.
+R397,2026-12-16,5,Tasting kit,Second order here. The dark roast is perfect with milk. Will order again.
+R398,2026-12-17,3,House blend,Ordered for the office. Delivery was a week late.
+R399,2026-12-17,5,Gift box,Bought this for my dad. The gift box looks beautiful. Five stars.
+R400,2026-12-17,5,Gift box,Subscriber since summer. My mom loved the gift box. Five stars.
+R401,2026-12-17,3,Gift box,Second order here. The corners were all bent. Hope they fix this.
+R402,2026-12-17,2,Gift box,Gift for my sister. The box was crushed and a bag had split. Not happy.
+R403,2026-12-17,2,Winter Solstice blend,Long-time customer. Shipping was really slow. Disappointed.
+R404,2026-12-17,2,Gift box,Subscriber since summer. The tin inside was dented.
+R405,2026-12-17,5,Ethiopia Guji,First order. The Winter Solstice blend is fantastic.
+R406,2026-12-18,4,Gift box,"Smooth and chocolatey with no bitterness. Sadly, it looked like someone sat on the box. Mostly happy."
+R407,2026-12-18,4,Gift box,"Bought this for my dad. Great balance and not too acidic. Sadly, the corners were all bent."
+R408,2026-12-18,4,Gift box,It made a perfect birthday present. Will order again.
+R409,2026-12-18,3,Gift box,Smooth and chocolatey with no bitterness. But the box was crushed and a bag had split. Hope they fix this.
+R410,2026-12-18,3,Gift box,Gift for my sister. The corners were all bent. Mixed feelings.
+R411,2026-12-18,2,Gift box,Subscriber since summer. The box was torn open when it arrived. Disappointed.
+R412,2026-12-18,5,Gift box,The gift box looks beautiful. Five stars.
+R413,2026-12-18,5,Gift box,Second order here. The handwritten card was a nice touch. Five stars.
+R414,2026-12-18,5,Gift box,Second order here. The tasting kit made a lovely gift. Highly recommend.
+R415,2026-12-18,1,Gift box,Gift for my sister. The box was torn open when it arrived. Would not recommend right now.
+R416,2026-12-18,5,Gift box,My mom loved the gift box. Highly recommend.
+R417,2026-12-18,4,House blend,Gift for my sister. The Ethiopian beans taste like blueberries. Mostly happy.
+R418,2026-12-18,5,Dark roast,Ordered for the office. The Ethiopian beans taste like blueberries. Five stars.
+R419,2026-12-18,5,House blend,Third bag this year. The coffee itself is excellent.
+R420,2026-12-19,4,Gift box,Third bag this year. Tastes way better than supermarket beans. Shame that the corners were all bent. Will order again.
+R421,2026-12-19,2,Ethiopia Guji,Ordered for the office. I ordered whole bean and got ground coffee.
+R422,2026-12-19,4,Gift box,The packaging is gorgeous. Mostly happy.
+R423,2026-12-19,2,Winter Solstice blend,Gift for my sister. Tracking didn't update for days. Disappointed.
+R424,2026-12-19,1,Gift box,Second order here. The box arrived crushed. Would not recommend right now.
+R425,2026-12-19,3,Gift box,First order. The lid was caved in. Hope they fix this.
+R426,2026-12-19,2,Gift box,Second order here. The tin inside was dented. Disappointed.
+R427,2026-12-19,5,Winter Solstice blend,Subscriber since summer. The coffee itself is excellent.
+R428,2026-12-19,5,Ethiopia Guji,My husband says it's the best coffee we've ordered. Five stars.
+R429,2026-12-19,5,House blend,Gift for my sister. The decaf actually tastes like real coffee. Highly recommend.
+R430,2026-12-19,5,Dark roast,You can smell the fresh roast when you open the bag. Five stars.
+R431,2026-12-19,5,Ethiopia Guji,Gift for my sister. Smooth and chocolatey with no bitterness.
+R432,2026-12-20,4,Gift box,First order. The Winter Solstice blend is fantastic. Only problem: the box was torn open when it arrived. Mostly happy.
+R433,2026-12-20,3,Ethiopia Guji,Third bag this year. You can smell the fresh roast when you open the bag. But shipping was really slow. Mixed feelings.
+R434,2026-12-20,3,Gift box,Rich flavor every single morning. But the corners were all bent. Mixed feelings.
+R435,2026-12-20,3,Subscription,My husband says it's the best coffee we've ordered. Only problem: there's no cancel button in my account. Hope they fix this.
+R436,2026-12-20,5,Gift box,Second order here. The packaging is gorgeous.
+R437,2026-12-20,5,Gift box,My mom loved the gift box. Will order again.
+R438,2026-12-20,1,Gift box,The box arrived crushed. Very frustrating.
+R439,2026-12-20,3,Gift box,Ordered for the office. The box arrived crushed. Mixed feelings.
+R440,2026-12-20,5,Gift box,Ordered for the office. It made a perfect birthday present.
+R441,2026-12-20,1,Subscription,I was charged again after I cancelled. Very frustrating.
+R442,2026-12-20,5,Dark roast,Bought this for my dad. My husband says it's the best coffee we've ordered. Will order again.
+R443,2026-12-20,5,Ethiopia Guji,Third bag this year. The Ethiopian beans taste like blueberries.
+R444,2026-12-21,3,Dark roast,Gift for my sister. Wrong grind size again. Mixed feelings.
+R445,2026-12-21,2,Gift box,First order. It looked like someone sat on the box.
+R446,2026-12-21,2,House blend,Third bag this year. Support took a week to reply.
+R447,2026-12-21,2,Gift box,Subscriber since summer. The box was torn open when it arrived. Not happy.
+R448,2026-12-21,5,Gift box,First order. The packaging is gorgeous. Highly recommend.
+R449,2026-12-21,4,Tasting kit,Bought this for my dad. Tastes way better than supermarket beans. Mostly happy.
+R450,2026-12-22,4,Gift box,"First order. The dark roast is perfect with milk. However, the box was ruined so I couldn't give it as a gift. Mostly happy."
+R451,2026-12-22,5,Tasting kit,Long-time customer. A bag went missing and support sorted it out the same day. Five stars.
+R452,2026-12-22,3,Gift box,The espresso blend makes a lovely crema. Only problem: the new box feels thin and flimsy. Hope they fix this.
+R453,2026-12-22,5,Gift box,My mom loved the gift box. Five stars.
+R454,2026-12-22,5,Gift box,Bought this for my dad. The packaging is gorgeous. Highly recommend.
+R455,2026-12-22,5,Gift box,Gift for my sister. The handwritten card was a nice touch.
+R456,2026-12-22,5,Winter Solstice blend,Bought this for my dad. The Ethiopian beans taste like blueberries.
+R457,2026-12-22,5,Dark roast,Third bag this year. The decaf actually tastes like real coffee.
+R458,2026-12-23,4,Gift box,"The decaf actually tastes like real coffee. However, it looked like someone sat on the box. Mostly happy."
+R459,2026-12-23,1,Gift box,Second order here. The new box feels thin and flimsy. Not ordering again.
+R460,2026-12-23,1,Ethiopia Guji,Long-time customer. It's hard to justify the price. Not ordering again.
+R461,2026-12-23,5,Gift box,Long-time customer. The handwritten card was a nice touch. Five stars.
+R462,2026-12-23,4,House blend,It's pricey but you get what you pay for. Mostly happy.
+R463,2026-12-23,3,Gift box,Long-time customer. The box was ruined so I couldn't give it as a gift. Mixed feelings.
+R464,2026-12-23,3,Gift box,Third bag this year. The box arrived crushed. Hope they fix this.
+R465,2026-12-23,5,Tasting kit,Gift for my sister. The Winter Solstice blend is fantastic. Will order again.
+R466,2026-12-23,5,House blend,Bought this for my dad. Great balance and not too acidic.
+R467,2026-12-24,5,Gift box,Ordered for the office. The handwritten card was a nice touch. Highly recommend.
+R468,2026-12-24,3,Subscription,"Subscriber since summer. Tastes way better than supermarket beans. Sadly, I had to email three times to cancel. Mixed feelings."
+R469,2026-12-24,4,Gift box,The tasting kit made a lovely gift.
+R470,2026-12-24,2,Winter Solstice blend,Long-time customer. It arrived three days after the promised date.
+R471,2026-12-24,1,Winter Solstice blend,Subscriber since summer. It's hard to justify the price. Very frustrating.
+R472,2026-12-24,4,Gift box,Ordered for the office. My mom loved the gift box.
+R473,2026-12-24,2,Ethiopia Guji,Third bag this year. It came pre-ground even though I picked whole bean. Disappointed.
+R474,2026-12-24,5,Gift box,Ordered for the office. The tasting kit made a lovely gift. Will order again.
+R475,2026-12-25,5,Ethiopia Guji,First order. Great value for the quality.
+R476,2026-12-25,4,Dark roast,Gift for my sister. The Winter Solstice blend is fantastic. Only problem: it took two weeks to ship.
+R477,2026-12-25,5,Ethiopia Guji,It's pricey but you get what you pay for.
+R478,2026-12-25,4,Gift box,First order. It made a perfect birthday present. Mostly happy.
+R479,2026-12-25,2,Gift box,Ordered for the office. The box arrived crushed. Disappointed.
+R480,2026-12-25,2,Ethiopia Guji,It took 12 days to arrive.
+R481,2026-12-25,2,Gift box,First order. The box was crushed and a bag had split. Disappointed.
+R482,2026-12-26,4,Gift box,Fresh and full of flavor. Shame that the box arrived crushed.
+R483,2026-12-26,3,Gift box,The gift box was squashed on one corner. Mixed feelings.
+R484,2026-12-26,3,Ethiopia Guji,Subscriber since summer. It took 12 days to arrive. Hope they fix this.
+R485,2026-12-26,5,Gift box,The gift box looks beautiful. Highly recommend.
+R486,2026-12-26,1,Ethiopia Guji,The grind is too fine for my French press. Would not recommend right now.
+R487,2026-12-27,3,Subscription,"Great balance and not too acidic. Sadly, I had to email three times to cancel."
+R488,2026-12-27,5,Gift box,Third bag this year. My mom loved the gift box. Five stars.
+R489,2026-12-27,5,Gift box,Long-time customer. My mom loved the gift box. Five stars.
+R490,2026-12-27,2,Gift box,Second order here. The box was torn open when it arrived. Disappointed.
+R491,2026-12-27,5,Ethiopia Guji,Gift for my sister. Worth every penny.
+R492,2026-12-27,3,Gift box,Third bag this year. The tin inside was dented.
+R493,2026-12-27,2,Winter Solstice blend,Wrong grind size again.
+R494,2026-12-27,2,Dark roast,Third bag this year. Delivery was a week late. Disappointed.
+R495,2026-12-27,5,Dark roast,First order. Customer service was quick and kind. Five stars.
+R496,2026-12-27,2,Gift box,Ordered for the office. The box was crushed and a bag had split. Not happy.
+R497,2026-12-27,1,Gift box,First order. It looked like someone sat on the box. Would not recommend right now.
+R498,2026-12-27,5,Tasting kit,Subscriber since summer. The Ethiopian beans taste like blueberries. Will order again.
+R499,2026-12-27,5,Dark roast,Long-time customer. Best coffee I've had all year.
+R500,2026-12-27,5,Dark roast,Third bag this year. The espresso blend makes a lovely crema. Highly recommend.

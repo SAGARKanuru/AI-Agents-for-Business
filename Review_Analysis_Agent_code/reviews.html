@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Review insights</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #f4f5f7; color: #1f2430; margin: 0; }
+  header { background: #fff; border-bottom: 1px solid #e3e6ec; padding: 14px 24px; font-weight: 600; font-size: 18px; }
+  main { display: grid; grid-template-columns: 760px 1fr; gap: 20px; padding: 24px; }
+  .card { background: #fff; border: 1px solid #e3e6ec; border-radius: 10px; padding: 18px 20px; }
+  .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 20px; }
+  .tile b { display: block; font-size: 32px; } .tile span { color: #6b7280; font-size: 14px; }
+  .label { font-size: 12px; font-weight: 700; color: #6b7280; letter-spacing: .04em; margin-bottom: 10px; }
+  .bar { display: grid; grid-template-columns: 200px 1fr 60px 60px; align-items: center; gap: 10px; padding: 10px 6px; cursor: pointer; border-radius: 6px; }
+  .bar:hover, .bar.sel { background: #eef3ff; }
+  .bar i { display: block; height: 26px; border-radius: 6px; background: #9ca3af; }
+  .bar:nth-child(1) i { background: #ef4444; } .bar:nth-child(2) i, .bar:nth-child(3) i { background: #f59e0b; }
+  .num { text-align: right; font-weight: 600; } .avg { text-align: right; color: #6b7280; }
+  .chips span { display: inline-block; background: #dcfce7; color: #15803d; border-radius: 16px; padding: 6px 12px; margin: 4px 6px 0 0; font-weight: 600; font-size: 14px; }
+  .weeks { display: flex; align-items: flex-end; gap: 8px; height: 130px; border-bottom: 1px solid #e3e6ec; margin: 10px 0 24px; }
+  .weeks div { flex: 1; background: #fca5a5; border-radius: 3px 3px 0 0; } .weeks div.hot { background: #ef4444; }
+  .review { border-top: 1px solid #eef0f3; padding: 12px 0; }
+  .meta { color: #6b7280; font-size: 13px; margin-bottom: 4px; } .stars { color: #f59e0b; letter-spacing: 2px; }
+  mark { background: #fef08a; }
+  .empty { color: #6b7280; text-align: center; margin-top: 120px; }
+</style>
+</head>
+<body>
+<header>Review insights</header>
+<main>
+  <section>
+    <div class="tiles" id="tiles"></div>
+    <div class="card"><div class="label">TOP COMPLAINTS · click one</div><div id="bars"></div></div>
+    <div style="margin-top:16px"><div class="label">MOST PRAISED</div><div class="chips" id="praise"></div></div>
+  </section>
+  <section class="card" id="detail"><p class="empty">Click a topic to see the reviews behind it</p></section>
+</main>
+<script>
+// Reads reviews.csv and tags.json (made by classify.py). Run: python -m http.server 8080
+function parseCSV(text) {
+  const rows = []; let row = [], cell = '', q = false;
+  for (let i = 0; i < text.length; i++) {
+    const c = text[i];
+    if (q) { if (c === '"' && text[i + 1] === '"') { cell += '"'; i++; } else if (c === '"') q = false; else cell += c; }
+    else if (c === '"') q = true;
+    else if (c === ',') { row.push(cell); cell = ''; }
+    else if (c === '\n') { row.push(cell); rows.push(row); row = []; cell = ''; }
+    else if (c !== '\r') cell += c;
+  }
+  if (cell || row.length) { row.push(cell); rows.push(row); }
+  const head = rows.shift();
+  return rows.filter(r => r.length === head.length).map(r => Object.fromEntries(head.map((h, k) => [h, r[k]])));
+}
+const esc = s => s.replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+function highlight(text, quote) {
+  const i = text.toLowerCase().indexOf(quote.toLowerCase());
+  if (i < 0) return esc(text);
+  return esc(text.slice(0, i)) + '<mark>' + esc(text.slice(i, i + quote.length)) + '</mark>' + esc(text.slice(i + quote.length));
+}
+const count = (list, key) => { const m = {}; list.forEach(x => m[key(x)] = (m[key(x)] || 0) + 1); return Object.entries(m).sort((a, b) => b[1] - a[1]); };
+
+Promise.all([fetch('reviews.csv').then(r => r.text()), fetch('tags.json').then(r => r.json())]).then(([csv, tags]) => {
+  const reviews = Object.fromEntries(parseCSV(csv).map(r => [r.id, r]));
+  const neg = tags.filter(t => t.sentiment === 'negative');
+  document.getElementById('tiles').innerHTML =
+    `<div class="card tile"><b>${Object.keys(reviews).length}</b><span>reviews read</span></div>` +
+    `<div class="card tile"><b>${tags.length}</b><span>tagged mentions</span></div>` +
+    `<div class="card tile"><b>${neg.length}</b><span>complaints</span></div>`;
+  const top = count(neg, t => t.topic).slice(0, 6), max = top[0][1];
+  const bars = document.getElementById('bars');
+  top.forEach(([topic, n]) => {
+    const hits = neg.filter(t => t.topic === topic);
+    const avg = hits.reduce((s, t) => s + t.stars, 0) / n;
+    const row = document.createElement('div'); row.className = 'bar';
+    row.innerHTML = `<span>${esc(topic)}</span><i style="width:${100 * n / max}%"></i><span class="num">${n}</span><span class="avg">${avg.toFixed(1)}</span>`;
+    row.onclick = () => { bars.querySelectorAll('.bar').forEach(b => b.classList.remove('sel')); row.classList.add('sel'); show(topic, hits); };
+    bars.appendChild(row);
+  });
+  document.getElementById('praise').innerHTML = count(tags.filter(t => t.sentiment === 'positive'), t => t.topic).slice(0, 3)
+    .map(([t, n]) => `<span>${esc(t)} ${n}</span>`).join('');
+
+  function show(topic, hits) {
+    const start = new Date('2026-09-28');   // first Monday of the data
+    const weeks = Array(13).fill(0);
+    hits.forEach(h => { const w = Math.floor((new Date(h.date) - start) / 6048e5); if (w >= 0 && w < 13) weeks[w]++; });
+    const nz = weeks.filter(Boolean).sort((a, b) => a - b), med = nz[Math.floor(nz.length / 2)] || 1, wmax = Math.max(...weeks, 1);
+    const list = [...hits].sort((a, b) => b.date.localeCompare(a.date)).map(h => {
+      const r = reviews[h.id];
+      return `<div class="review"><div class="meta"><span class="stars">${'★'.repeat(r.stars)}${'☆'.repeat(5 - r.stars)}</span> ${r.id} · ${r.date} · ${esc(r.product)}</div>${highlight(r.text, h.quote)}</div>`;
+    }).join('');
+    document.getElementById('detail').innerHTML =
+      `<div class="label" style="color:#b91c1c">${esc(topic).toUpperCase()} · ${hits.length} complaints · per week, Oct to Dec</div>` +
+      `<div class="weeks">${weeks.map(v => `<div class="${v >= 3 * med ? 'hot' : ''}" style="height:${100 * v / wmax}%"></div>`).join('')}</div>` + list;
+  }
+});
+</script>
+</body>
+</html>
