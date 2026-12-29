@@ -15,3 +15,6 @@ pipeline.csv
 extracted.json
 checked.json
 invoices.xlsx
+notes.json
+followups.json
+meeting_notes.md

@@ -8,7 +8,7 @@ job, with tested code and a human always in control.
 | 1 | AI Inbox Agent | Sorts a support inbox, drafts replies with an order lookup tool, and waits for a human to approve | [AI_Inbox_Agent_code](AI_Inbox_Agent_code/) |
 | 2 | Lead Research Agent | Researches sales leads with tools, scores them with rules in code, and drafts personal emails for the best ones | [Lead_Research_Agent_code](Lead_Research_Agent_code/) |
 | 3 | Invoice Extraction Agent | Turns PDF invoices into an Excel file, and flags duplicates, math errors and changed bank accounts | [Invoice_Agent_code](Invoice_Agent_code/) |
-| 4 | Meeting Notes Agent | *Coming soon* | |
+| 4 | Meeting Notes Agent | Turns a transcript into decisions, owned tasks and follow-ups, with an exact quote behind every task | [Meeting_Notes_Agent_code](Meeting_Notes_Agent_code/) |
 | 5 | Review Analysis Agent | *Coming soon* | |
 | 6 | Booking Agent | *Coming soon* | |
 | 7 | Content Repurposing Agent | *Coming soon* | |
