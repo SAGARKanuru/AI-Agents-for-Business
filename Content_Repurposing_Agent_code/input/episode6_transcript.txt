@@ -1,0 +1,127 @@
+Transcript: AI Agents for Business, Episode 6, Booking Agent (YouTube, 6:33)
+
+Can we book a tasting on Saturday?
+Is Friday at four free?
+Ten people next week?
+Kettle & Crate gets messages like these all day.
+Someone checks this calendar, writes back, waits, and checks again.
+And last month, two groups showed up for the same Saturday tasting.
+Double bookings happen when someone looks at the calendar, and books a few minutes later, after it changed.
+Today we build an agent that takes bookings by chat, checks the calendar, and never double-books.
+And I'll test it with a real race, live.
+You'll get to guess what happens.
+Welcome to AI Agents for Business.
+This is episode six: the booking agent.
+A customer chats with the agent.
+The agent can't touch the calendar directly.
+It has two tools.
+One checks availability.
+The other books a slot.
+Both read the calendar file.
+And here's the key: the website books through the same book_slot tool, with the same rules, written in Python.
+That's where double bookings get stopped.
+Here's the calendar, a simple JSON file.
+Each tasting has an ID, a start time, eight seats, and how many are booked.
+New file: tools.py.
+Load and save the calendar, and a tiny helper, so it says one seat, not one seats.
+The first tool lists the slots on a day, and how many seats are left.
+The docstring matters.
+It's what the model reads to decide when to use the tool.
+The second tool books.
+And it starts with the rules: groups of one to eight, and an email that looks like an email.
+Now the most important line.
+We read the file again, right before booking.
+Not what the agent saw a minute ago.
+What's true now.
+If there aren't enough seats, refuse.
+Otherwise, add the guests, save, and return BOOKED.
+And a quick test, with no AI at all.
+Check Saturday, and try to book twelve people.
+Run it.
+Saturday has three seats at ten, six at one, and 16:00 is full.
+Twelve people: refused.
+The rules work before any model is involved.
+Now the agent.
+New file: booking_agent.py.
+We import our two tools.
+The system prompt.
+Today's date, so Saturday means something.
+The opening times.
+And two habits: check before you offer a time, and repeat the details and wait for a clear yes.
+Plus one hard rule.
+Never say a booking is confirmed, unless book_slot returned BOOKED.
+create_agent, with the model and both tools.
+That's the whole agent.
+Then a chat loop.
+We keep the whole conversation, so it remembers names and times between messages.
+We print every tool result, so you can see exactly what it did, not just what it says.
+And a final check in Python.
+If the reply says booked or confirmed, but nothing was booked, we flag it.
+Let's chat.
+I'm Priya.
+Can I book a tasting for three people on Saturday morning?
+It checked the calendar first.
+10:00 has exactly three seats left, and it asks for my name and email.
+Ten, please.
+Priya Shah, priya@example.com.
+It repeats everything and waits for a yes.
+It doesn't book on its own.
+But while Priya reads that, someone books two seats on the website.
+Same Saturday, same 10:00.
+Now there's only one seat left.
+And Priya doesn't know.
+Pause.
+Priya types yes.
+What happens?
+Is she booked anyway?
+Does it book one seat out of three?
+Does it refuse and offer another time?
+Or does it crash?
+Comment your letter.
+Three.
+Two.
+One.
+Priya types: yes.
+Book slot read the file again, saw one seat, and refused.
+The agent checked again, and offered 13:00 instead.
+If you picked C, you got it.
+Yes, 13:00 works.
+Booked.
+And this time the tool really returned BOOKED, so the confirmation is true.
+On the calendar: 10:00 has the website booking, 13:00 has Priya.
+Nobody is double-booked.
+One more, a tricky one.
+Can twelve of us come on Sunday?
+Closed on Sundays, and twelve is over the limit, so it points to the events team.
+No made-up slot, and no booking.
+A few rules for booking agents.
+Check availability at booking time, not when the agent looked.
+Put the rules in the tool, in Python.
+Party size, opening hours, email.
+The prompt can't be your only lock.
+Confirm before you book.
+Repeat the details, and wait for a yes.
+Only the tool can say booked.
+Flag any reply that claims it anyway.
+And after a refusal, check again, then offer a real alternative.
+To use it for real, connect your real calendar: Google Calendar, Outlook, or Calendly.
+Swap the JSON file for a database.
+A transaction makes sure two bookings can't land at exactly the same moment.
+Send the confirmation email, but only after book_slot says BOOKED.
+And put the chat where your customers already are: your website, WhatsApp, or Instagram.
+Your turn.
+What would you let a booking agent do on its own?
+Book?
+Reschedule?
+Cancel?
+Refund money?
+Tell me in the comments where you'd draw the line.
+Let's recap.
+Two tools, check and book, with the rules in Python, inside book_slot.
+Read the calendar again before every booking.
+Confirm first, and trust only BOOKED.
+In the next episode, we build a content repurposing agent.
+One video goes in, and posts for LinkedIn, X, and a newsletter come out.
+The code is linked in the description.
+Leave your guess and your answer in the comments.
+Subscribe, and see you in episode seven.
