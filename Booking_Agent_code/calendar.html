@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tasting calendar</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #f4f5f7; color: #1f2430; margin: 0; }
+  header { background: #fff; border-bottom: 1px solid #e3e6ec; padding: 14px 24px; display: flex; justify-content: space-between; }
+  header b { font-size: 18px; } header span { color: #6b7280; }
+  main { padding: 24px; }
+  table { border-collapse: separate; border-spacing: 10px; width: 100%; }
+  th { color: #6b7280; font-weight: 600; } td.time { color: #6b7280; width: 70px; }
+  td.slot { background: #fff; border: 1px solid #e3e6ec; border-radius: 10px; padding: 14px; vertical-align: top; transition: box-shadow .3s; }
+  td.slot.full { background: #fef2f2; } td.slot.changed { box-shadow: 0 0 0 3px #2563eb; }
+  td.closed { background: #f1f2f5; border-radius: 10px; color: #6b7280; text-align: center; }
+  .dots { display: grid; grid-template-columns: repeat(4, 18px); gap: 8px; margin-bottom: 10px; }
+  .dots i { width: 18px; height: 18px; border-radius: 50%; background: #e5e7eb; }
+  .dots i.on { background: #3b82f6; } .full .dots i.on { background: #ef4444; }
+  .left { font-weight: 700; color: #15803d; } .left.few { color: #b45309; } .full .left { color: #b91c1c; }
+  .guests { font-size: 13px; color: #6b7280; margin-top: 6px; }
+</style>
+</head>
+<body>
+<header><b>Tasting calendar</b><span id="updated"></span></header>
+<main><table id="cal"></table></main>
+<script>
+// Reads slots.json (written by tools.py) every 2 seconds. Run: python -m http.server 8080
+const TIMES = ['10:00', '13:00', '16:00'];
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+let before = {};
+async function draw() {
+  const slots = await fetch('slots.json?' + Date.now()).then(r => r.json());
+  const days = [...new Set(slots.map(s => s.start.slice(0, 10)))].sort();
+  const last = new Date(days[days.length - 1] + 'T12:00'); last.setDate(last.getDate() + 1);
+  const cols = [...days, last.toISOString().slice(0, 10)];          // the day after: shown as closed
+  let html = '<tr><th></th>' + cols.map(d => `<th>${new Date(d + 'T12:00').toLocaleDateString('en-GB', {weekday: 'short', day: 'numeric', month: 'short'})}</th>`).join('') + '</tr>';
+  for (const t of TIMES) {
+    html += `<tr><td class="time">${t}</td>`;
+    for (const d of cols) {
+      const s = slots.find(x => x.start === `${d} ${t}`);
+      if (!s) { html += `<td class="closed">${t === '13:00' ? 'Closed' : ''}</td>`; continue; }
+      const left = s.capacity - s.booked;
+      const changed = before[s.id] !== undefined && before[s.id] !== s.booked;
+      const dots = Array.from({length: s.capacity}, (_, k) => `<i class="${k < s.booked ? 'on' : ''}"></i>`).join('');
+      const guests = (s.guests || []).map(g => `${esc(g.name)} (${g.people})`).join(', ');
+      html += `<td class="slot ${left <= 0 ? 'full' : ''} ${changed ? 'changed' : ''}"><div class="dots">${dots}</div>` +
+              `<div class="left ${left < 3 ? 'few' : ''}">${left <= 0 ? 'FULL' : left + ' left'}</div>` +
+              (guests ? `<div class="guests">${guests}</div>` : '') + '</td>';
+      before[s.id] = s.booked;
+    }
+    html += '</tr>';
+  }
+  document.getElementById('cal').innerHTML = html;
+  document.getElementById('updated').textContent = 'updated ' + new Date().toLocaleTimeString();
+}
+draw(); setInterval(draw, 2000);
+</script>
+</body>
+</html>
