@@ -1,0 +1,44 @@
+[
+ {
+  "id": "T-301",
+  "opened": "2026-12-23",
+  "topic": "damaged gift box",
+  "customer": "Anika R.",
+  "text": "Gift box arrived crushed, the tin is dented."
+ },
+ {
+  "id": "T-302",
+  "opened": "2026-12-24",
+  "topic": "damaged gift box",
+  "customer": "Tom B.",
+  "text": "Box was torn open on arrival, can I get a replacement?"
+ },
+ {
+  "id": "T-303",
+  "opened": "2026-12-26",
+  "topic": "damaged gift box",
+  "customer": "Lea M.",
+  "text": "Corners bent, couldn't give it as a present."
+ },
+ {
+  "id": "T-304",
+  "opened": "2026-12-22",
+  "topic": "wholesale invoice",
+  "customer": "Corner Cafe",
+  "text": "Invoice total doesn't match our order."
+ },
+ {
+  "id": "T-305",
+  "opened": "2026-12-25",
+  "topic": "cancel subscription",
+  "customer": "Raj P.",
+  "text": "I can't find the cancel button."
+ },
+ {
+  "id": "T-306",
+  "opened": "2026-12-27",
+  "topic": "booking change",
+  "customer": "Priya S.",
+  "text": "Can we move our tasting from 13:00 to 16:00?"
+ }
+]

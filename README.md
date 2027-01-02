@@ -13,7 +13,7 @@ job, with tested code and a human always in control.
 | 6 | Booking Agent | Takes bookings by chat with two tools, checks the calendar again before every booking, and never double-books | [Booking_Agent_code](Booking_Agent_code/) |
 | 7 | Content Repurposing Agent | A Claude Code skill that turns one video into a LinkedIn post, an X thread and a newsletter, with a Python check for invented numbers | [Content_Repurposing_Agent_code](Content_Repurposing_Agent_code/) |
 | 8 | Data Analyst Agent | Ask a spreadsheet questions: the agent runs pandas code, shows its work, and Python flags any number not from the data | [Data_Analyst_Agent_code](Data_Analyst_Agent_code/) |
-| 9 | An AI Operations Team | *Coming soon* | |
+| 9 | An AI Operations Team | A manager agent asks three specialist agents and writes a Monday brief, says so when data is missing, and every number is traced | [AI_Operations_Team_code](AI_Operations_Team_code/) |
 | 10 | Automate and Measure | *Coming soon* | |
 
 ## Setup

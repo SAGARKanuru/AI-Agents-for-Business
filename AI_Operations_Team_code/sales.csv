@@ -1,0 +1,1372 @@
+order_id,date,product,channel,quantity,unit_price,revenue,refunded
+K00001,2026-01-01,House blend,website,1,16,16,no
+K00002,2026-01-01,Ethiopia Guji,wholesale,12,15.4,184.8,no
+K00003,2026-01-02,House blend,website,1,16,16,no
+K00004,2026-01-02,Dark roast,website,1,16,16,no
+K00005,2026-01-03,House blend,website,1,16,16,no
+K00006,2026-01-03,Tasting kit,website,2,32,64,no
+K00007,2026-01-04,Subscription,website,1,28,28,no
+K00008,2026-01-04,House blend,website,3,16,48,no
+K00009,2026-01-04,Subscription,website,1,28,28,no
+K00010,2026-01-04,Ethiopia Guji,instagram,3,22,66,no
+K00011,2026-01-05,House blend,instagram,1,16,16,no
+K00012,2026-01-05,House blend,website,1,16,16,no
+K00013,2026-01-05,House blend,website,1,16,16,no
+K00014,2026-01-05,Ethiopia Guji,instagram,2,22,44,no
+K00015,2026-01-06,Tasting kit,instagram,2,32,64,no
+K00016,2026-01-07,House blend,website,1,16,16,no
+K00017,2026-01-07,House blend,website,1,16,16,no
+K00018,2026-01-08,Dark roast,website,1,16,16,no
+K00019,2026-01-08,Subscription,website,1,28,28,no
+K00020,2026-01-08,House blend,website,1,16,16,no
+K00021,2026-01-08,House blend,instagram,1,16,16,no
+K00022,2026-01-08,Dark roast,website,1,16,16,no
+K00023,2026-01-09,Dark roast,instagram,2,16,32,no
+K00024,2026-01-09,Tasting kit,website,1,32,32,no
+K00025,2026-01-09,Subscription,instagram,3,28,84,yes
+K00026,2026-01-10,House blend,website,1,16,16,no
+K00027,2026-01-10,House blend,wholesale,10,11.2,112.0,no
+K00028,2026-01-11,Gift box,instagram,2,45,90,no
+K00029,2026-01-11,House blend,instagram,1,16,16,no
+K00030,2026-01-11,House blend,wholesale,20,11.2,224.0,no
+K00031,2026-01-12,Ethiopia Guji,website,2,22,44,no
+K00032,2026-01-12,Dark roast,website,1,16,16,no
+K00033,2026-01-12,Gift box,instagram,1,45,45,no
+K00034,2026-01-12,House blend,website,1,16,16,no
+K00035,2026-01-13,House blend,website,1,16,16,no
+K00036,2026-01-13,House blend,instagram,2,16,32,no
+K00037,2026-01-13,Gift box,instagram,1,45,45,no
+K00038,2026-01-13,House blend,instagram,1,16,16,no
+K00039,2026-01-13,Gift box,website,1,45,45,no
+K00040,2026-01-14,Dark roast,instagram,1,16,16,no
+K00041,2026-01-14,Dark roast,website,1,16,16,no
+K00042,2026-01-14,Tasting kit,website,2,32,64,no
+K00043,2026-01-14,House blend,website,1,16,16,no
+K00044,2026-01-14,Tasting kit,website,1,32,32,no
+K00045,2026-01-15,Dark roast,website,1,16,16,no
+K00046,2026-01-15,Gift box,instagram,1,45,45,no
+K00047,2026-01-15,Dark roast,website,1,16,16,no
+K00048,2026-01-15,House blend,instagram,1,16,16,no
+K00049,2026-01-15,Subscription,instagram,2,28,56,no
+K00050,2026-01-15,House blend,instagram,1,16,16,no
+K00051,2026-01-15,Gift box,website,1,45,45,no
+K00052,2026-01-16,House blend,instagram,1,16,16,no
+K00053,2026-01-16,Tasting kit,website,1,32,32,no
+K00054,2026-01-16,Ethiopia Guji,instagram,1,22,22,no
+K00055,2026-01-16,Dark roast,website,1,16,16,no
+K00056,2026-01-17,Subscription,website,1,28,28,no
+K00057,2026-01-17,House blend,website,1,16,16,no
+K00058,2026-01-17,Subscription,instagram,2,28,56,no
+K00059,2026-01-17,House blend,website,1,16,16,no
+K00060,2026-01-18,Ethiopia Guji,website,1,22,22,no
+K00061,2026-01-18,Tasting kit,website,2,32,64,no
+K00062,2026-01-18,Tasting kit,instagram,1,32,32,no
+K00063,2026-01-19,Ethiopia Guji,website,1,22,22,no
+K00064,2026-01-19,Dark roast,wholesale,30,11.2,336.0,no
+K00065,2026-01-20,Subscription,website,2,28,56,no
+K00066,2026-01-20,Dark roast,instagram,1,16,16,no
+K00067,2026-01-21,House blend,website,1,16,16,no
+K00068,2026-01-21,Tasting kit,website,2,32,64,no
+K00069,2026-01-21,House blend,website,1,16,16,no
+K00070,2026-01-22,House blend,website,1,16,16,no
+K00071,2026-01-22,Dark roast,website,1,16,16,no
+K00072,2026-01-23,Ethiopia Guji,instagram,1,22,22,no
+K00073,2026-01-24,House blend,website,1,16,16,no
+K00074,2026-01-24,Dark roast,instagram,2,16,32,no
+K00075,2026-01-25,House blend,website,2,16,32,no
+K00076,2026-01-25,Tasting kit,instagram,1,32,32,no
+K00077,2026-01-26,Subscription,website,1,28,28,no
+K00078,2026-01-26,Subscription,website,1,28,28,no
+K00079,2026-01-26,Dark roast,instagram,1,16,16,no
+K00080,2026-01-27,House blend,website,1,16,16,no
+K00081,2026-01-27,Subscription,instagram,1,28,28,no
+K00082,2026-01-27,House blend,website,1,16,16,no
+K00083,2026-01-27,House blend,instagram,1,16,16,no
+K00084,2026-01-27,Dark roast,website,3,16,48,no
+K00085,2026-01-27,House blend,wholesale,15,11.2,168.0,no
+K00086,2026-01-28,Tasting kit,website,1,32,32,no
+K00087,2026-01-29,Dark roast,website,1,16,16,no
+K00088,2026-01-29,Dark roast,website,2,16,32,no
+K00089,2026-01-30,Subscription,website,1,28,28,no
+K00090,2026-01-30,Gift box,instagram,1,45,45,no
+K00091,2026-01-31,House blend,instagram,1,16,16,no
+K00092,2026-01-31,Gift box,website,2,45,90,no
+K00093,2026-01-31,House blend,website,1,16,16,no
+K00094,2026-02-01,House blend,instagram,1,16,16,no
+K00095,2026-02-01,House blend,website,1,16,16,no
+K00096,2026-02-01,House blend,website,1,16,16,no
+K00097,2026-02-02,Dark roast,website,1,16,16,no
+K00098,2026-02-02,Ethiopia Guji,website,1,22,22,no
+K00099,2026-02-02,Dark roast,website,2,16,32,no
+K00100,2026-02-03,Dark roast,instagram,2,16,32,no
+K00101,2026-02-03,Subscription,website,1,28,28,no
+K00102,2026-02-03,Ethiopia Guji,website,1,22,22,no
+K00103,2026-02-04,Dark roast,instagram,1,16,16,no
+K00104,2026-02-04,House blend,website,1,16,16,no
+K00105,2026-02-04,House blend,instagram,1,16,16,no
+K00106,2026-02-04,Dark roast,website,1,16,16,no
+K00107,2026-02-04,Tasting kit,website,1,32,32,no
+K00108,2026-02-05,House blend,website,2,16,32,no
+K00109,2026-02-05,Dark roast,website,3,16,48,no
+K00110,2026-02-06,Ethiopia Guji,instagram,1,22,22,no
+K00111,2026-02-07,House blend,instagram,1,16,16,no
+K00112,2026-02-07,Dark roast,website,1,16,16,no
+K00113,2026-02-07,House blend,website,1,16,16,no
+K00114,2026-02-07,Dark roast,instagram,1,16,16,no
+K00115,2026-02-07,House blend,website,1,16,16,no
+K00116,2026-02-07,Dark roast,instagram,1,16,16,no
+K00117,2026-02-08,Subscription,website,3,28,84,no
+K00118,2026-02-08,Ethiopia Guji,website,1,22,22,no
+K00119,2026-02-08,Tasting kit,website,2,32,64,no
+K00120,2026-02-08,Dark roast,wholesale,20,11.2,224.0,no
+K00121,2026-02-09,Ethiopia Guji,instagram,3,22,66,no
+K00122,2026-02-11,Subscription,website,1,28,28,no
+K00123,2026-02-11,Dark roast,website,1,16,16,no
+K00124,2026-02-11,Subscription,website,3,28,84,no
+K00125,2026-02-11,Ethiopia Guji,website,1,22,22,no
+K00126,2026-02-11,House blend,wholesale,20,11.2,224.0,no
+K00127,2026-02-12,Dark roast,website,1,16,16,no
+K00128,2026-02-12,House blend,website,1,16,16,no
+K00129,2026-02-12,House blend,website,1,16,16,no
+K00130,2026-02-14,Subscription,website,1,28,28,no
+K00131,2026-02-14,Ethiopia Guji,website,1,22,22,no
+K00132,2026-02-14,Subscription,website,1,28,28,no
+K00133,2026-02-14,Dark roast,instagram,1,16,16,no
+K00134,2026-02-14,House blend,website,1,16,16,no
+K00135,2026-02-14,House blend,website,1,16,16,no
+K00136,2026-02-15,Ethiopia Guji,website,2,22,44,no
+K00137,2026-02-15,Dark roast,instagram,1,16,16,no
+K00138,2026-02-15,House blend,instagram,1,16,16,no
+K00139,2026-02-15,House blend,website,2,16,32,no
+K00140,2026-02-15,Gift box,instagram,1,45,45,no
+K00141,2026-02-16,Subscription,instagram,3,28,84,no
+K00142,2026-02-16,Dark roast,website,1,16,16,no
+K00143,2026-02-17,House blend,instagram,1,16,16,no
+K00144,2026-02-17,House blend,instagram,2,16,32,no
+K00145,2026-02-17,Dark roast,website,2,16,32,no
+K00146,2026-02-17,Ethiopia Guji,instagram,1,22,22,no
+K00147,2026-02-18,House blend,website,2,16,32,no
+K00148,2026-02-18,House blend,website,1,16,16,no
+K00149,2026-02-18,Dark roast,website,3,16,48,no
+K00150,2026-02-18,Dark roast,wholesale,20,11.2,224.0,no
+K00151,2026-02-19,Subscription,website,1,28,28,no
+K00152,2026-02-19,House blend,website,1,16,16,no
+K00153,2026-02-19,Ethiopia Guji,website,2,22,44,no
+K00154,2026-02-20,House blend,instagram,1,16,16,no
+K00155,2026-02-20,House blend,website,1,16,16,no
+K00156,2026-02-20,House blend,website,1,16,16,no
+K00157,2026-02-20,Gift box,instagram,2,45,90,no
+K00158,2026-02-20,House blend,wholesale,24,11.2,268.8,no
+K00159,2026-02-21,Dark roast,website,1,16,16,no
+K00160,2026-02-21,House blend,website,2,16,32,no
+K00161,2026-02-21,Subscription,website,1,28,28,no
+K00162,2026-02-21,Subscription,website,1,28,28,yes
+K00163,2026-02-22,Ethiopia Guji,instagram,1,22,22,no
+K00164,2026-02-22,House blend,website,2,16,32,no
+K00165,2026-02-23,Tasting kit,instagram,1,32,32,no
+K00166,2026-02-23,Dark roast,website,1,16,16,no
+K00167,2026-02-23,Dark roast,instagram,3,16,48,no
+K00168,2026-02-23,House blend,instagram,1,16,16,no
+K00169,2026-02-23,House blend,instagram,1,16,16,no
+K00170,2026-02-24,House blend,website,1,16,16,no
+K00171,2026-02-24,Dark roast,website,1,16,16,no
+K00172,2026-02-25,Subscription,website,2,28,56,no
+K00173,2026-02-26,Gift box,website,1,45,45,no
+K00174,2026-02-26,Gift box,website,1,45,45,no
+K00175,2026-02-26,Subscription,website,1,28,28,no
+K00176,2026-02-26,Tasting kit,website,1,32,32,no
+K00177,2026-02-27,House blend,website,1,16,16,no
+K00178,2026-03-01,Subscription,website,1,28,28,no
+K00179,2026-03-01,Ethiopia Guji,website,1,22,22,no
+K00180,2026-03-02,House blend,website,2,16,32,no
+K00181,2026-03-02,Subscription,website,2,28,56,no
+K00182,2026-03-02,House blend,website,1,16,16,no
+K00183,2026-03-02,House blend,website,1,16,16,no
+K00184,2026-03-02,Tasting kit,website,1,32,32,no
+K00185,2026-03-02,Ethiopia Guji,website,1,22,22,no
+K00186,2026-03-03,House blend,website,1,16,16,no
+K00187,2026-03-03,Tasting kit,instagram,1,32,32,no
+K00188,2026-03-03,Dark roast,website,3,16,48,no
+K00189,2026-03-04,Dark roast,website,1,16,16,no
+K00190,2026-03-04,House blend,instagram,1,16,16,no
+K00191,2026-03-04,Tasting kit,website,1,32,32,no
+K00192,2026-03-04,House blend,website,2,16,32,no
+K00193,2026-03-04,House blend,website,2,16,32,no
+K00194,2026-03-06,Gift box,website,2,45,90,no
+K00195,2026-03-06,Tasting kit,website,2,32,64,no
+K00196,2026-03-06,Dark roast,wholesale,20,11.2,224.0,no
+K00197,2026-03-07,Gift box,website,1,45,45,no
+K00198,2026-03-08,House blend,website,1,16,16,no
+K00199,2026-03-08,Ethiopia Guji,instagram,2,22,44,no
+K00200,2026-03-08,Ethiopia Guji,website,1,22,22,no
+K00201,2026-03-08,House blend,website,2,16,32,no
+K00202,2026-03-08,Ethiopia Guji,wholesale,12,15.4,184.8,no
+K00203,2026-03-09,House blend,website,1,16,16,no
+K00204,2026-03-10,House blend,website,1,16,16,no
+K00205,2026-03-10,House blend,website,2,16,32,no
+K00206,2026-03-10,House blend,instagram,1,16,16,no
+K00207,2026-03-10,Ethiopia Guji,website,1,22,22,no
+K00208,2026-03-11,House blend,website,1,16,16,no
+K00209,2026-03-11,Tasting kit,website,1,32,32,no
+K00210,2026-03-11,Subscription,instagram,2,28,56,no
+K00211,2026-03-12,Dark roast,website,1,16,16,no
+K00212,2026-03-12,Dark roast,website,2,16,32,no
+K00213,2026-03-12,House blend,website,1,16,16,no
+K00214,2026-03-13,House blend,instagram,1,16,16,no
+K00215,2026-03-13,House blend,website,3,16,48,no
+K00216,2026-03-14,Ethiopia Guji,instagram,2,22,44,no
+K00217,2026-03-14,House blend,website,1,16,16,no
+K00218,2026-03-14,Ethiopia Guji,website,1,22,22,no
+K00219,2026-03-14,Subscription,website,1,28,28,no
+K00220,2026-03-14,House blend,website,1,16,16,no
+K00221,2026-03-14,Dark roast,website,1,16,16,no
+K00222,2026-03-15,House blend,website,1,16,16,no
+K00223,2026-03-15,House blend,website,1,16,16,no
+K00224,2026-03-15,House blend,instagram,1,16,16,no
+K00225,2026-03-16,House blend,website,1,16,16,no
+K00226,2026-03-16,House blend,website,1,16,16,no
+K00227,2026-03-17,House blend,instagram,1,16,16,no
+K00228,2026-03-17,House blend,website,1,16,16,no
+K00229,2026-03-17,Tasting kit,website,1,32,32,no
+K00230,2026-03-17,House blend,website,2,16,32,no
+K00231,2026-03-18,House blend,website,1,16,16,no
+K00232,2026-03-18,House blend,website,3,16,48,no
+K00233,2026-03-18,House blend,website,1,16,16,no
+K00234,2026-03-18,Ethiopia Guji,instagram,1,22,22,yes
+K00235,2026-03-18,Ethiopia Guji,wholesale,10,15.4,154.0,no
+K00236,2026-03-19,House blend,website,3,16,48,no
+K00237,2026-03-20,Gift box,website,1,45,45,no
+K00238,2026-03-20,Ethiopia Guji,website,1,22,22,no
+K00239,2026-03-20,Dark roast,instagram,1,16,16,no
+K00240,2026-03-20,Gift box,instagram,1,45,45,no
+K00241,2026-03-20,Gift box,website,1,45,45,no
+K00242,2026-03-22,Subscription,website,2,28,56,no
+K00243,2026-03-22,House blend,website,1,16,16,no
+K00244,2026-03-22,Dark roast,website,1,16,16,no
+K00245,2026-03-22,Subscription,website,1,28,28,no
+K00246,2026-03-22,House blend,instagram,1,16,16,no
+K00247,2026-03-23,Subscription,instagram,1,28,28,no
+K00248,2026-03-23,Ethiopia Guji,website,1,22,22,no
+K00249,2026-03-23,Tasting kit,website,1,32,32,no
+K00250,2026-03-23,Dark roast,website,2,16,32,no
+K00251,2026-03-24,Ethiopia Guji,instagram,1,22,22,no
+K00252,2026-03-24,Subscription,website,1,28,28,no
+K00253,2026-03-24,Ethiopia Guji,website,1,22,22,no
+K00254,2026-03-24,House blend,instagram,1,16,16,no
+K00255,2026-03-24,Subscription,website,1,28,28,no
+K00256,2026-03-25,Subscription,website,1,28,28,no
+K00257,2026-03-25,Dark roast,website,1,16,16,no
+K00258,2026-03-25,Tasting kit,website,3,32,96,no
+K00259,2026-03-26,Dark roast,website,1,16,16,no
+K00260,2026-03-26,Dark roast,wholesale,30,11.2,336.0,no
+K00261,2026-03-27,Ethiopia Guji,website,1,22,22,no
+K00262,2026-03-27,House blend,website,1,16,16,no
+K00263,2026-03-28,House blend,instagram,2,16,32,no
+K00264,2026-03-29,House blend,website,1,16,16,no
+K00265,2026-03-29,Subscription,website,1,28,28,no
+K00266,2026-03-29,Ethiopia Guji,instagram,1,22,22,no
+K00267,2026-03-29,Gift box,instagram,2,45,90,no
+K00268,2026-03-30,House blend,instagram,2,16,32,no
+K00269,2026-03-30,Dark roast,website,1,16,16,no
+K00270,2026-03-30,House blend,website,2,16,32,no
+K00271,2026-03-30,Ethiopia Guji,website,1,22,22,no
+K00272,2026-03-31,Dark roast,website,1,16,16,no
+K00273,2026-03-31,Subscription,website,1,28,28,no
+K00274,2026-04-01,House blend,website,1,16,16,no
+K00275,2026-04-01,House blend,website,1,16,16,no
+K00276,2026-04-02,Subscription,website,1,28,28,no
+K00277,2026-04-02,Ethiopia Guji,website,1,22,22,no
+K00278,2026-04-02,House blend,website,1,16,16,no
+K00279,2026-04-02,Gift box,website,2,45,90,no
+K00280,2026-04-03,House blend,website,1,16,16,no
+K00281,2026-04-03,House blend,instagram,1,16,16,no
+K00282,2026-04-03,Gift box,instagram,1,45,45,no
+K00283,2026-04-04,Ethiopia Guji,instagram,1,22,22,no
+K00284,2026-04-04,House blend,instagram,2,16,32,no
+K00285,2026-04-04,Gift box,website,1,45,45,no
+K00286,2026-04-04,Dark roast,instagram,1,16,16,no
+K00287,2026-04-04,House blend,website,1,16,16,no
+K00288,2026-04-04,Tasting kit,website,1,32,32,no
+K00289,2026-04-05,Dark roast,website,1,16,16,no
+K00290,2026-04-06,Ethiopia Guji,website,1,22,22,no
+K00291,2026-04-06,House blend,instagram,1,16,16,no
+K00292,2026-04-06,Tasting kit,instagram,1,32,32,no
+K00293,2026-04-06,Dark roast,website,1,16,16,no
+K00294,2026-04-08,Dark roast,website,1,16,16,no
+K00295,2026-04-09,Subscription,instagram,1,28,28,no
+K00296,2026-04-09,Dark roast,wholesale,12,11.2,134.4,no
+K00297,2026-04-10,House blend,website,2,16,32,no
+K00298,2026-04-10,Gift box,website,2,45,90,yes
+K00299,2026-04-10,Gift box,instagram,1,45,45,no
+K00300,2026-04-10,Dark roast,website,1,16,16,no
+K00301,2026-04-10,Subscription,website,2,28,56,no
+K00302,2026-04-10,Ethiopia Guji,website,1,22,22,no
+K00303,2026-04-11,House blend,instagram,1,16,16,no
+K00304,2026-04-11,Dark roast,instagram,1,16,16,no
+K00305,2026-04-11,House blend,website,1,16,16,yes
+K00306,2026-04-12,Dark roast,instagram,2,16,32,no
+K00307,2026-04-14,House blend,website,1,16,16,no
+K00308,2026-04-14,House blend,website,1,16,16,no
+K00309,2026-04-14,House blend,website,1,16,16,no
+K00310,2026-04-14,Gift box,website,1,45,45,no
+K00311,2026-04-14,House blend,website,1,16,16,no
+K00312,2026-04-15,Ethiopia Guji,website,1,22,22,no
+K00313,2026-04-15,Ethiopia Guji,instagram,1,22,22,no
+K00314,2026-04-16,House blend,instagram,1,16,16,no
+K00315,2026-04-16,House blend,website,2,16,32,no
+K00316,2026-04-17,Ethiopia Guji,website,1,22,22,no
+K00317,2026-04-17,Dark roast,website,1,16,16,no
+K00318,2026-04-17,House blend,instagram,1,16,16,no
+K00319,2026-04-17,Dark roast,instagram,1,16,16,no
+K00320,2026-04-17,House blend,website,1,16,16,no
+K00321,2026-04-17,Dark roast,website,1,16,16,no
+K00322,2026-04-18,Ethiopia Guji,instagram,1,22,22,no
+K00323,2026-04-18,Ethiopia Guji,website,1,22,22,no
+K00324,2026-04-18,House blend,website,1,16,16,no
+K00325,2026-04-18,Dark roast,instagram,1,16,16,no
+K00326,2026-04-18,Dark roast,website,1,16,16,no
+K00327,2026-04-18,Gift box,instagram,2,45,90,no
+K00328,2026-04-18,Ethiopia Guji,website,2,22,44,no
+K00329,2026-04-18,Subscription,website,1,28,28,no
+K00330,2026-04-18,Subscription,website,1,28,28,no
+K00331,2026-04-18,Ethiopia Guji,instagram,1,22,22,no
+K00332,2026-04-18,House blend,instagram,1,16,16,no
+K00333,2026-04-19,Ethiopia Guji,website,1,22,22,no
+K00334,2026-04-19,Subscription,instagram,1,28,28,no
+K00335,2026-04-19,Dark roast,website,1,16,16,no
+K00336,2026-04-20,Ethiopia Guji,website,1,22,22,no
+K00337,2026-04-20,Ethiopia Guji,website,1,22,22,no
+K00338,2026-04-20,Tasting kit,website,1,32,32,no
+K00339,2026-04-20,Dark roast,website,1,16,16,no
+K00340,2026-04-21,Dark roast,instagram,1,16,16,no
+K00341,2026-04-21,House blend,instagram,1,16,16,no
+K00342,2026-04-21,Ethiopia Guji,instagram,1,22,22,no
+K00343,2026-04-22,Ethiopia Guji,website,1,22,22,no
+K00344,2026-04-22,Tasting kit,instagram,1,32,32,no
+K00345,2026-04-23,House blend,website,2,16,32,no
+K00346,2026-04-23,House blend,website,1,16,16,no
+K00347,2026-04-23,Dark roast,website,1,16,16,no
+K00348,2026-04-23,Gift box,website,1,45,45,no
+K00349,2026-04-23,Ethiopia Guji,website,2,22,44,no
+K00350,2026-04-24,Gift box,website,1,45,45,no
+K00351,2026-04-24,Dark roast,instagram,2,16,32,no
+K00352,2026-04-24,Gift box,website,1,45,45,no
+K00353,2026-04-24,Dark roast,website,1,16,16,no
+K00354,2026-04-24,Dark roast,wholesale,20,11.2,224.0,no
+K00355,2026-04-25,Tasting kit,website,2,32,64,no
+K00356,2026-04-25,Ethiopia Guji,wholesale,10,15.4,154.0,no
+K00357,2026-04-26,Ethiopia Guji,website,1,22,22,no
+K00358,2026-04-26,Gift box,website,2,45,90,no
+K00359,2026-04-26,House blend,website,1,16,16,no
+K00360,2026-04-26,Gift box,website,1,45,45,no
+K00361,2026-04-26,House blend,website,1,16,16,no
+K00362,2026-04-27,Subscription,website,3,28,84,no
+K00363,2026-04-27,Subscription,website,1,28,28,no
+K00364,2026-04-27,House blend,instagram,1,16,16,no
+K00365,2026-04-27,House blend,website,1,16,16,no
+K00366,2026-04-27,Dark roast,instagram,1,16,16,no
+K00367,2026-04-28,Gift box,website,1,45,45,no
+K00368,2026-04-28,Gift box,website,1,45,45,yes
+K00369,2026-04-29,House blend,wholesale,20,11.2,224.0,no
+K00370,2026-04-30,Tasting kit,instagram,1,32,32,no
+K00371,2026-04-30,Ethiopia Guji,instagram,1,22,22,no
+K00372,2026-04-30,Dark roast,instagram,1,16,16,no
+K00373,2026-05-02,House blend,website,1,16,16,no
+K00374,2026-05-03,House blend,instagram,1,16,16,no
+K00375,2026-05-03,Gift box,instagram,1,45,45,no
+K00376,2026-05-03,House blend,website,1,16,16,no
+K00377,2026-05-03,House blend,website,1,16,16,no
+K00378,2026-05-04,Ethiopia Guji,instagram,1,22,22,no
+K00379,2026-05-04,Dark roast,instagram,1,16,16,no
+K00380,2026-05-04,Dark roast,instagram,1,16,16,no
+K00381,2026-05-05,Ethiopia Guji,website,1,22,22,no
+K00382,2026-05-05,Subscription,website,1,28,28,no
+K00383,2026-05-05,Dark roast,instagram,1,16,16,no
+K00384,2026-05-05,Tasting kit,website,2,32,64,no
+K00385,2026-05-05,House blend,website,2,16,32,no
+K00386,2026-05-05,House blend,website,1,16,16,no
+K00387,2026-05-06,Dark roast,website,1,16,16,no
+K00388,2026-05-06,House blend,instagram,1,16,16,no
+K00389,2026-05-06,Dark roast,website,1,16,16,no
+K00390,2026-05-06,Subscription,website,1,28,28,no
+K00391,2026-05-06,Dark roast,website,1,16,16,no
+K00392,2026-05-06,House blend,website,1,16,16,no
+K00393,2026-05-07,Dark roast,instagram,1,16,16,no
+K00394,2026-05-07,Tasting kit,instagram,1,32,32,no
+K00395,2026-05-08,Dark roast,website,1,16,16,no
+K00396,2026-05-08,Subscription,instagram,1,28,28,no
+K00397,2026-05-08,Dark roast,website,2,16,32,no
+K00398,2026-05-09,Dark roast,instagram,1,16,16,no
+K00399,2026-05-09,Dark roast,instagram,1,16,16,no
+K00400,2026-05-09,House blend,website,1,16,16,no
+K00401,2026-05-10,House blend,website,1,16,16,no
+K00402,2026-05-10,Subscription,instagram,2,28,56,no
+K00403,2026-05-10,House blend,website,1,16,16,no
+K00404,2026-05-11,Tasting kit,website,1,32,32,no
+K00405,2026-05-12,House blend,website,1,16,16,no
+K00406,2026-05-13,Subscription,website,2,28,56,no
+K00407,2026-05-13,House blend,website,2,16,32,no
+K00408,2026-05-13,House blend,website,1,16,16,no
+K00409,2026-05-14,Gift box,instagram,1,45,45,no
+K00410,2026-05-14,Ethiopia Guji,website,1,22,22,no
+K00411,2026-05-14,House blend,website,1,16,16,no
+K00412,2026-05-14,Gift box,website,2,45,90,no
+K00413,2026-05-14,Dark roast,website,1,16,16,no
+K00414,2026-05-14,Subscription,website,1,28,28,no
+K00415,2026-05-14,House blend,wholesale,24,11.2,268.8,no
+K00416,2026-05-15,Dark roast,website,1,16,16,no
+K00417,2026-05-15,House blend,website,1,16,16,no
+K00418,2026-05-15,Dark roast,website,1,16,16,no
+K00419,2026-05-16,Tasting kit,instagram,1,32,32,no
+K00420,2026-05-16,House blend,website,1,16,16,no
+K00421,2026-05-16,Gift box,website,1,45,45,no
+K00422,2026-05-16,House blend,website,1,16,16,no
+K00423,2026-05-16,Ethiopia Guji,website,1,22,22,no
+K00424,2026-05-17,House blend,website,1,16,16,no
+K00425,2026-05-17,Tasting kit,website,3,32,96,no
+K00426,2026-05-18,Tasting kit,website,1,32,32,no
+K00427,2026-05-19,House blend,website,1,16,16,no
+K00428,2026-05-19,Ethiopia Guji,instagram,1,22,22,no
+K00429,2026-05-19,House blend,website,2,16,32,no
+K00430,2026-05-19,House blend,instagram,3,16,48,no
+K00431,2026-05-19,Dark roast,instagram,2,16,32,no
+K00432,2026-05-19,Tasting kit,website,1,32,32,no
+K00433,2026-05-19,Dark roast,wholesale,10,11.2,112.0,no
+K00434,2026-05-20,Subscription,instagram,1,28,28,no
+K00435,2026-05-20,Ethiopia Guji,website,1,22,22,no
+K00436,2026-05-20,House blend,instagram,1,16,16,no
+K00437,2026-05-20,House blend,instagram,1,16,16,no
+K00438,2026-05-20,House blend,instagram,2,16,32,no
+K00439,2026-05-21,Dark roast,website,1,16,16,no
+K00440,2026-05-21,Subscription,website,1,28,28,no
+K00441,2026-05-21,Subscription,website,1,28,28,no
+K00442,2026-05-21,Dark roast,website,1,16,16,no
+K00443,2026-05-21,Tasting kit,website,2,32,64,no
+K00444,2026-05-22,Dark roast,website,1,16,16,no
+K00445,2026-05-22,Ethiopia Guji,website,1,22,22,no
+K00446,2026-05-22,Tasting kit,website,2,32,64,no
+K00447,2026-05-23,Ethiopia Guji,website,1,22,22,no
+K00448,2026-05-23,Ethiopia Guji,instagram,1,22,22,no
+K00449,2026-05-23,Ethiopia Guji,wholesale,15,15.4,231.0,no
+K00450,2026-05-24,Ethiopia Guji,website,3,22,66,no
+K00451,2026-05-24,House blend,website,2,16,32,no
+K00452,2026-05-24,Subscription,website,1,28,28,no
+K00453,2026-05-24,Dark roast,instagram,1,16,16,no
+K00454,2026-05-24,House blend,website,1,16,16,no
+K00455,2026-05-24,House blend,website,1,16,16,no
+K00456,2026-05-25,Subscription,website,1,28,28,no
+K00457,2026-05-25,Ethiopia Guji,website,1,22,22,no
+K00458,2026-05-25,House blend,website,1,16,16,no
+K00459,2026-05-25,House blend,website,1,16,16,no
+K00460,2026-05-25,Ethiopia Guji,wholesale,20,15.4,308.0,no
+K00461,2026-05-26,Ethiopia Guji,instagram,1,22,22,no
+K00462,2026-05-26,Dark roast,website,1,16,16,no
+K00463,2026-05-26,Ethiopia Guji,website,1,22,22,no
+K00464,2026-05-26,Tasting kit,instagram,1,32,32,no
+K00465,2026-05-27,Ethiopia Guji,website,2,22,44,no
+K00466,2026-05-27,Dark roast,website,1,16,16,no
+K00467,2026-05-27,House blend,website,1,16,16,no
+K00468,2026-05-29,Dark roast,instagram,1,16,16,no
+K00469,2026-05-29,House blend,website,1,16,16,no
+K00470,2026-05-29,House blend,instagram,1,16,16,no
+K00471,2026-05-30,Dark roast,website,1,16,16,yes
+K00472,2026-05-30,Dark roast,website,2,16,32,no
+K00473,2026-05-30,Subscription,website,1,28,28,no
+K00474,2026-05-30,Gift box,website,1,45,45,yes
+K00475,2026-05-31,Ethiopia Guji,website,2,22,44,no
+K00476,2026-05-31,House blend,website,3,16,48,no
+K00477,2026-05-31,House blend,website,2,16,32,yes
+K00478,2026-06-01,Subscription,instagram,1,28,28,no
+K00479,2026-06-01,Subscription,website,3,28,84,no
+K00480,2026-06-01,Dark roast,instagram,1,16,16,no
+K00481,2026-06-01,Dark roast,website,3,16,48,no
+K00482,2026-06-02,Dark roast,website,1,16,16,no
+K00483,2026-06-02,Dark roast,instagram,2,16,32,no
+K00484,2026-06-02,Ethiopia Guji,website,1,22,22,no
+K00485,2026-06-03,Gift box,website,3,45,135,no
+K00486,2026-06-03,House blend,website,2,16,32,no
+K00487,2026-06-04,Subscription,website,2,28,56,no
+K00488,2026-06-04,Ethiopia Guji,website,1,22,22,no
+K00489,2026-06-06,Dark roast,instagram,3,16,48,no
+K00490,2026-06-06,Ethiopia Guji,website,1,22,22,no
+K00491,2026-06-06,Subscription,website,2,28,56,no
+K00492,2026-06-07,Tasting kit,website,1,32,32,no
+K00493,2026-06-07,Ethiopia Guji,website,2,22,44,no
+K00494,2026-06-07,Dark roast,website,1,16,16,no
+K00495,2026-06-07,Subscription,website,1,28,28,no
+K00496,2026-06-08,House blend,instagram,1,16,16,no
+K00497,2026-06-08,Ethiopia Guji,website,1,22,22,no
+K00498,2026-06-08,Ethiopia Guji,website,1,22,22,no
+K00499,2026-06-09,Gift box,instagram,1,45,45,no
+K00500,2026-06-09,Gift box,website,1,45,45,no
+K00501,2026-06-10,House blend,instagram,1,16,16,no
+K00502,2026-06-10,House blend,instagram,1,16,16,no
+K00503,2026-06-10,Tasting kit,instagram,2,32,64,yes
+K00504,2026-06-11,Ethiopia Guji,wholesale,15,15.4,231.0,no
+K00505,2026-06-12,Dark roast,website,2,16,32,no
+K00506,2026-06-12,House blend,website,1,16,16,no
+K00507,2026-06-12,House blend,website,1,16,16,no
+K00508,2026-06-12,Gift box,instagram,1,45,45,no
+K00509,2026-06-12,Ethiopia Guji,website,1,22,22,no
+K00510,2026-06-12,House blend,website,1,16,16,no
+K00511,2026-06-12,Ethiopia Guji,wholesale,20,15.4,308.0,no
+K00512,2026-06-13,House blend,instagram,1,16,16,no
+K00513,2026-06-13,House blend,instagram,1,16,16,no
+K00514,2026-06-13,Dark roast,instagram,2,16,32,no
+K00515,2026-06-14,Ethiopia Guji,website,1,22,22,no
+K00516,2026-06-14,House blend,instagram,1,16,16,no
+K00517,2026-06-14,Subscription,website,1,28,28,no
+K00518,2026-06-15,Subscription,website,1,28,28,no
+K00519,2026-06-15,House blend,instagram,2,16,32,no
+K00520,2026-06-15,Gift box,website,1,45,45,no
+K00521,2026-06-15,House blend,website,1,16,16,no
+K00522,2026-06-15,Ethiopia Guji,website,1,22,22,no
+K00523,2026-06-15,Ethiopia Guji,website,1,22,22,no
+K00524,2026-06-16,Subscription,instagram,1,28,28,no
+K00525,2026-06-16,Ethiopia Guji,website,2,22,44,no
+K00526,2026-06-16,Ethiopia Guji,website,1,22,22,no
+K00527,2026-06-16,Dark roast,instagram,1,16,16,no
+K00528,2026-06-17,House blend,website,1,16,16,no
+K00529,2026-06-17,Ethiopia Guji,website,2,22,44,no
+K00530,2026-06-17,House blend,website,2,16,32,no
+K00531,2026-06-17,House blend,website,1,16,16,no
+K00532,2026-06-18,House blend,website,1,16,16,no
+K00533,2026-06-18,House blend,website,1,16,16,no
+K00534,2026-06-18,House blend,website,2,16,32,no
+K00535,2026-06-18,House blend,wholesale,10,11.2,112.0,no
+K00536,2026-06-19,Tasting kit,website,1,32,32,no
+K00537,2026-06-19,Subscription,instagram,1,28,28,no
+K00538,2026-06-19,House blend,website,1,16,16,no
+K00539,2026-06-19,House blend,website,2,16,32,no
+K00540,2026-06-20,Tasting kit,website,1,32,32,no
+K00541,2026-06-20,House blend,instagram,2,16,32,no
+K00542,2026-06-20,Gift box,website,1,45,45,no
+K00543,2026-06-21,House blend,instagram,1,16,16,no
+K00544,2026-06-21,Subscription,website,1,28,28,no
+K00545,2026-06-21,Dark roast,website,3,16,48,no
+K00546,2026-06-23,Ethiopia Guji,instagram,1,22,22,no
+K00547,2026-06-23,Tasting kit,website,1,32,32,no
+K00548,2026-06-23,Tasting kit,instagram,1,32,32,no
+K00549,2026-06-23,House blend,instagram,1,16,16,no
+K00550,2026-06-23,Tasting kit,website,1,32,32,no
+K00551,2026-06-23,Dark roast,website,1,16,16,no
+K00552,2026-06-23,Subscription,website,2,28,56,no
+K00553,2026-06-24,House blend,website,1,16,16,no
+K00554,2026-06-24,Subscription,website,1,28,28,no
+K00555,2026-06-25,House blend,website,1,16,16,no
+K00556,2026-06-25,House blend,instagram,1,16,16,no
+K00557,2026-06-25,Ethiopia Guji,wholesale,30,15.4,462.0,no
+K00558,2026-06-26,Dark roast,website,3,16,48,no
+K00559,2026-06-26,House blend,instagram,2,16,32,no
+K00560,2026-06-26,Tasting kit,website,1,32,32,no
+K00561,2026-06-27,House blend,website,1,16,16,no
+K00562,2026-06-27,Gift box,instagram,1,45,45,no
+K00563,2026-06-27,House blend,website,1,16,16,no
+K00564,2026-06-27,Tasting kit,website,1,32,32,no
+K00565,2026-06-27,House blend,website,1,16,16,no
+K00566,2026-06-27,House blend,website,1,16,16,no
+K00567,2026-06-27,Ethiopia Guji,website,1,22,22,no
+K00568,2026-06-27,Gift box,website,1,45,45,no
+K00569,2026-06-27,House blend,website,1,16,16,no
+K00570,2026-06-28,House blend,website,2,16,32,no
+K00571,2026-06-28,Subscription,instagram,1,28,28,no
+K00572,2026-06-28,Gift box,website,1,45,45,no
+K00573,2026-06-29,Subscription,website,1,28,28,no
+K00574,2026-06-29,House blend,website,1,16,16,no
+K00575,2026-06-29,House blend,website,1,16,16,no
+K00576,2026-06-30,Ethiopia Guji,website,1,22,22,no
+K00577,2026-06-30,Ethiopia Guji,website,1,22,22,no
+K00578,2026-06-30,Subscription,website,1,28,28,no
+K00579,2026-07-01,Tasting kit,website,1,32,32,no
+K00580,2026-07-01,Ethiopia Guji,wholesale,10,15.4,154.0,no
+K00581,2026-07-02,House blend,website,1,16,16,no
+K00582,2026-07-03,Ethiopia Guji,instagram,1,22,22,no
+K00583,2026-07-03,Gift box,instagram,2,45,90,no
+K00584,2026-07-03,Subscription,website,2,28,56,no
+K00585,2026-07-03,Subscription,instagram,1,28,28,no
+K00586,2026-07-03,House blend,website,1,16,16,no
+K00587,2026-07-04,Dark roast,instagram,1,16,16,no
+K00588,2026-07-04,House blend,instagram,1,16,16,no
+K00589,2026-07-04,House blend,website,1,16,16,no
+K00590,2026-07-04,Tasting kit,website,3,32,96,no
+K00591,2026-07-05,Tasting kit,website,1,32,32,no
+K00592,2026-07-05,Gift box,website,1,45,45,no
+K00593,2026-07-05,Dark roast,website,1,16,16,no
+K00594,2026-07-05,Tasting kit,instagram,2,32,64,no
+K00595,2026-07-05,House blend,website,1,16,16,no
+K00596,2026-07-06,Ethiopia Guji,instagram,2,22,44,no
+K00597,2026-07-06,Gift box,website,1,45,45,no
+K00598,2026-07-06,Ethiopia Guji,website,1,22,22,no
+K00599,2026-07-06,Ethiopia Guji,website,1,22,22,no
+K00600,2026-07-06,Subscription,instagram,2,28,56,no
+K00601,2026-07-06,Gift box,instagram,1,45,45,yes
+K00602,2026-07-07,Tasting kit,website,1,32,32,no
+K00603,2026-07-07,House blend,website,1,16,16,no
+K00604,2026-07-07,House blend,website,1,16,16,no
+K00605,2026-07-07,Dark roast,website,1,16,16,no
+K00606,2026-07-07,Tasting kit,website,3,32,96,no
+K00607,2026-07-07,Ethiopia Guji,website,1,22,22,no
+K00608,2026-07-08,Subscription,website,2,28,56,no
+K00609,2026-07-08,Subscription,website,1,28,28,no
+K00610,2026-07-08,House blend,wholesale,15,11.2,168.0,no
+K00611,2026-07-08,House blend,wholesale,15,11.2,168.0,no
+K00612,2026-07-09,House blend,website,1,16,16,no
+K00613,2026-07-09,Dark roast,website,2,16,32,no
+K00614,2026-07-09,Gift box,website,2,45,90,no
+K00615,2026-07-10,Dark roast,website,2,16,32,no
+K00616,2026-07-10,House blend,instagram,1,16,16,no
+K00617,2026-07-10,Subscription,website,1,28,28,no
+K00618,2026-07-10,House blend,wholesale,10,11.2,112.0,no
+K00619,2026-07-11,Subscription,website,1,28,28,no
+K00620,2026-07-11,Tasting kit,website,1,32,32,no
+K00621,2026-07-11,Ethiopia Guji,website,2,22,44,no
+K00622,2026-07-12,Ethiopia Guji,website,1,22,22,no
+K00623,2026-07-12,Subscription,instagram,2,28,56,no
+K00624,2026-07-12,Ethiopia Guji,instagram,1,22,22,no
+K00625,2026-07-13,Dark roast,instagram,1,16,16,no
+K00626,2026-07-13,House blend,website,2,16,32,no
+K00627,2026-07-13,House blend,website,1,16,16,no
+K00628,2026-07-13,Subscription,website,2,28,56,no
+K00629,2026-07-13,House blend,wholesale,24,11.2,268.8,no
+K00630,2026-07-14,Ethiopia Guji,website,1,22,22,no
+K00631,2026-07-14,Dark roast,website,1,16,16,no
+K00632,2026-07-14,Ethiopia Guji,website,1,22,22,no
+K00633,2026-07-15,House blend,instagram,1,16,16,no
+K00634,2026-07-15,Dark roast,website,2,16,32,no
+K00635,2026-07-15,Tasting kit,website,1,32,32,no
+K00636,2026-07-15,Dark roast,website,1,16,16,no
+K00637,2026-07-16,Dark roast,website,1,16,16,no
+K00638,2026-07-16,Gift box,website,2,45,90,yes
+K00639,2026-07-16,Subscription,website,1,28,28,no
+K00640,2026-07-17,Dark roast,website,1,16,16,no
+K00641,2026-07-17,House blend,instagram,1,16,16,no
+K00642,2026-07-18,Gift box,website,1,45,45,no
+K00643,2026-07-19,Subscription,instagram,2,28,56,no
+K00644,2026-07-19,Dark roast,instagram,2,16,32,no
+K00645,2026-07-19,House blend,website,3,16,48,no
+K00646,2026-07-20,Tasting kit,website,1,32,32,no
+K00647,2026-07-21,Subscription,instagram,1,28,28,no
+K00648,2026-07-21,Gift box,instagram,1,45,45,no
+K00649,2026-07-21,Subscription,website,1,28,28,no
+K00650,2026-07-22,Ethiopia Guji,instagram,3,22,66,no
+K00651,2026-07-22,House blend,website,1,16,16,no
+K00652,2026-07-23,House blend,website,1,16,16,no
+K00653,2026-07-23,Subscription,website,1,28,28,no
+K00654,2026-07-24,House blend,website,2,16,32,no
+K00655,2026-07-24,House blend,website,1,16,16,no
+K00656,2026-07-25,House blend,website,1,16,16,no
+K00657,2026-07-25,Dark roast,website,2,16,32,no
+K00658,2026-07-26,House blend,website,1,16,16,no
+K00659,2026-07-27,Tasting kit,website,1,32,32,no
+K00660,2026-07-27,House blend,instagram,1,16,16,no
+K00661,2026-07-27,House blend,website,1,16,16,no
+K00662,2026-07-27,Ethiopia Guji,website,1,22,22,no
+K00663,2026-07-27,House blend,instagram,1,16,16,no
+K00664,2026-07-28,Ethiopia Guji,instagram,1,22,22,no
+K00665,2026-07-28,House blend,website,3,16,48,no
+K00666,2026-07-29,Subscription,website,1,28,28,no
+K00667,2026-07-29,Dark roast,website,1,16,16,no
+K00668,2026-07-29,Dark roast,website,2,16,32,no
+K00669,2026-07-29,Gift box,website,1,45,45,no
+K00670,2026-07-30,House blend,instagram,1,16,16,no
+K00671,2026-07-31,Dark roast,website,2,16,32,no
+K00672,2026-07-31,House blend,website,1,16,16,no
+K00673,2026-07-31,House blend,instagram,1,16,16,no
+K00674,2026-08-01,House blend,website,1,16,16,no
+K00675,2026-08-01,House blend,website,1,16,16,no
+K00676,2026-08-01,Ethiopia Guji,website,1,22,22,no
+K00677,2026-08-02,Ethiopia Guji,instagram,1,22,22,no
+K00678,2026-08-02,Gift box,instagram,1,45,45,no
+K00679,2026-08-02,House blend,website,1,16,16,no
+K00680,2026-08-03,Gift box,website,2,45,90,no
+K00681,2026-08-03,Dark roast,instagram,1,16,16,no
+K00682,2026-08-04,House blend,website,1,16,16,no
+K00683,2026-08-04,Dark roast,instagram,1,16,16,no
+K00684,2026-08-05,Subscription,website,2,28,56,no
+K00685,2026-08-05,Gift box,website,1,45,45,yes
+K00686,2026-08-05,Dark roast,website,1,16,16,no
+K00687,2026-08-05,Subscription,website,1,28,28,no
+K00688,2026-08-06,Ethiopia Guji,instagram,1,22,22,no
+K00689,2026-08-06,House blend,website,1,16,16,no
+K00690,2026-08-06,House blend,website,1,16,16,no
+K00691,2026-08-07,Tasting kit,website,1,32,32,no
+K00692,2026-08-07,Tasting kit,website,1,32,32,no
+K00693,2026-08-07,Subscription,website,1,28,28,no
+K00694,2026-08-07,Ethiopia Guji,wholesale,20,15.4,308.0,no
+K00695,2026-08-08,Ethiopia Guji,website,1,22,22,no
+K00696,2026-08-09,Subscription,instagram,1,28,28,no
+K00697,2026-08-09,Gift box,website,1,45,45,no
+K00698,2026-08-10,House blend,website,1,16,16,no
+K00699,2026-08-10,Tasting kit,website,1,32,32,no
+K00700,2026-08-10,Ethiopia Guji,website,2,22,44,no
+K00701,2026-08-10,House blend,website,1,16,16,no
+K00702,2026-08-11,Subscription,website,1,28,28,no
+K00703,2026-08-11,Tasting kit,website,1,32,32,no
+K00704,2026-08-11,Dark roast,website,1,16,16,no
+K00705,2026-08-11,House blend,instagram,1,16,16,no
+K00706,2026-08-11,Gift box,instagram,2,45,90,no
+K00707,2026-08-11,Tasting kit,website,2,32,64,no
+K00708,2026-08-11,Dark roast,website,1,16,16,no
+K00709,2026-08-12,Dark roast,website,1,16,16,no
+K00710,2026-08-12,House blend,website,1,16,16,no
+K00711,2026-08-13,Subscription,website,2,28,56,no
+K00712,2026-08-13,Dark roast,website,2,16,32,no
+K00713,2026-08-14,Dark roast,instagram,1,16,16,no
+K00714,2026-08-14,Ethiopia Guji,instagram,1,22,22,no
+K00715,2026-08-14,House blend,website,1,16,16,no
+K00716,2026-08-14,House blend,instagram,2,16,32,no
+K00717,2026-08-14,House blend,instagram,1,16,16,no
+K00718,2026-08-14,Subscription,instagram,1,28,28,no
+K00719,2026-08-14,Dark roast,website,1,16,16,no
+K00720,2026-08-15,Subscription,instagram,1,28,28,no
+K00721,2026-08-15,Dark roast,website,1,16,16,no
+K00722,2026-08-15,Tasting kit,instagram,2,32,64,no
+K00723,2026-08-15,Dark roast,website,1,16,16,no
+K00724,2026-08-16,Dark roast,instagram,1,16,16,no
+K00725,2026-08-17,House blend,instagram,1,16,16,no
+K00726,2026-08-18,House blend,website,1,16,16,no
+K00727,2026-08-18,Ethiopia Guji,instagram,1,22,22,no
+K00728,2026-08-18,Subscription,instagram,1,28,28,yes
+K00729,2026-08-18,House blend,website,1,16,16,no
+K00730,2026-08-18,Dark roast,wholesale,20,11.2,224.0,no
+K00731,2026-08-19,House blend,website,1,16,16,no
+K00732,2026-08-19,House blend,website,1,16,16,no
+K00733,2026-08-20,Ethiopia Guji,instagram,1,22,22,no
+K00734,2026-08-20,House blend,website,2,16,32,no
+K00735,2026-08-20,House blend,website,1,16,16,no
+K00736,2026-08-21,Tasting kit,website,1,32,32,no
+K00737,2026-08-21,Gift box,website,1,45,45,no
+K00738,2026-08-21,House blend,website,1,16,16,no
+K00739,2026-08-22,Tasting kit,website,1,32,32,no
+K00740,2026-08-22,House blend,website,1,16,16,no
+K00741,2026-08-22,Dark roast,website,1,16,16,no
+K00742,2026-08-22,Subscription,website,2,28,56,no
+K00743,2026-08-23,Ethiopia Guji,website,1,22,22,no
+K00744,2026-08-23,Subscription,website,1,28,28,no
+K00745,2026-08-23,Tasting kit,website,1,32,32,no
+K00746,2026-08-23,Tasting kit,website,2,32,64,no
+K00747,2026-08-23,Dark roast,website,1,16,16,no
+K00748,2026-08-24,Subscription,instagram,1,28,28,no
+K00749,2026-08-24,Gift box,instagram,1,45,45,no
+K00750,2026-08-24,Dark roast,website,2,16,32,no
+K00751,2026-08-24,Dark roast,website,1,16,16,no
+K00752,2026-08-24,Dark roast,website,1,16,16,no
+K00753,2026-08-25,Dark roast,instagram,1,16,16,no
+K00754,2026-08-25,Subscription,instagram,1,28,28,no
+K00755,2026-08-26,House blend,website,1,16,16,no
+K00756,2026-08-26,Dark roast,website,2,16,32,no
+K00757,2026-08-26,House blend,instagram,2,16,32,yes
+K00758,2026-08-26,House blend,website,1,16,16,no
+K00759,2026-08-26,Dark roast,website,1,16,16,no
+K00760,2026-08-26,Ethiopia Guji,wholesale,24,15.4,369.6,no
+K00761,2026-08-27,Dark roast,instagram,1,16,16,no
+K00762,2026-08-27,Gift box,instagram,1,45,45,no
+K00763,2026-08-27,Ethiopia Guji,instagram,1,22,22,no
+K00764,2026-08-28,Dark roast,website,1,16,16,no
+K00765,2026-08-28,House blend,website,1,16,16,no
+K00766,2026-08-29,Subscription,website,1,28,28,no
+K00767,2026-08-29,Dark roast,instagram,1,16,16,no
+K00768,2026-08-31,Tasting kit,website,1,32,32,no
+K00769,2026-08-31,Ethiopia Guji,website,1,22,22,no
+K00770,2026-08-31,Ethiopia Guji,website,2,22,44,no
+K00771,2026-09-01,House blend,instagram,1,16,16,no
+K00772,2026-09-01,House blend,website,1,16,16,no
+K00773,2026-09-02,House blend,website,1,16,16,no
+K00774,2026-09-02,House blend,instagram,1,16,16,no
+K00775,2026-09-03,Tasting kit,website,2,32,64,no
+K00776,2026-09-03,Ethiopia Guji,instagram,1,22,22,no
+K00777,2026-09-03,Dark roast,instagram,1,16,16,no
+K00778,2026-09-03,Subscription,instagram,1,28,28,no
+K00779,2026-09-03,Gift box,website,1,45,45,no
+K00780,2026-09-03,Dark roast,website,1,16,16,no
+K00781,2026-09-03,House blend,instagram,1,16,16,no
+K00782,2026-09-04,Dark roast,website,1,16,16,no
+K00783,2026-09-04,House blend,instagram,2,16,32,no
+K00784,2026-09-04,House blend,website,1,16,16,no
+K00785,2026-09-04,Dark roast,website,1,16,16,no
+K00786,2026-09-04,Gift box,website,1,45,45,no
+K00787,2026-09-05,Ethiopia Guji,website,2,22,44,no
+K00788,2026-09-05,Dark roast,instagram,1,16,16,no
+K00789,2026-09-05,Subscription,website,1,28,28,no
+K00790,2026-09-05,House blend,instagram,1,16,16,yes
+K00791,2026-09-05,Tasting kit,website,1,32,32,no
+K00792,2026-09-05,House blend,website,1,16,16,no
+K00793,2026-09-05,House blend,instagram,1,16,16,no
+K00794,2026-09-05,House blend,website,1,16,16,no
+K00795,2026-09-05,House blend,website,1,16,16,no
+K00796,2026-09-06,Ethiopia Guji,instagram,1,22,22,no
+K00797,2026-09-06,Dark roast,instagram,1,16,16,no
+K00798,2026-09-06,Subscription,website,1,28,28,no
+K00799,2026-09-06,House blend,instagram,1,16,16,no
+K00800,2026-09-07,Dark roast,website,1,16,16,no
+K00801,2026-09-07,House blend,website,1,16,16,yes
+K00802,2026-09-08,Dark roast,website,3,16,48,no
+K00803,2026-09-08,Gift box,website,3,45,135,no
+K00804,2026-09-08,House blend,instagram,2,16,32,no
+K00805,2026-09-09,House blend,website,1,16,16,no
+K00806,2026-09-09,Dark roast,instagram,2,16,32,no
+K00807,2026-09-10,Tasting kit,website,1,32,32,no
+K00808,2026-09-10,Ethiopia Guji,instagram,1,22,22,no
+K00809,2026-09-10,Dark roast,website,1,16,16,no
+K00810,2026-09-11,Dark roast,instagram,2,16,32,no
+K00811,2026-09-11,Dark roast,website,1,16,16,no
+K00812,2026-09-11,Ethiopia Guji,instagram,1,22,22,no
+K00813,2026-09-12,House blend,instagram,2,16,32,no
+K00814,2026-09-12,Tasting kit,website,1,32,32,no
+K00815,2026-09-12,Dark roast,website,1,16,16,no
+K00816,2026-09-12,Ethiopia Guji,instagram,1,22,22,no
+K00817,2026-09-12,Ethiopia Guji,wholesale,10,15.4,154.0,no
+K00818,2026-09-13,Dark roast,website,2,16,32,no
+K00819,2026-09-13,Gift box,website,1,45,45,no
+K00820,2026-09-14,House blend,website,1,16,16,no
+K00821,2026-09-14,Dark roast,website,1,16,16,no
+K00822,2026-09-14,Gift box,website,2,45,90,no
+K00823,2026-09-14,Subscription,instagram,2,28,56,no
+K00824,2026-09-15,Gift box,website,1,45,45,yes
+K00825,2026-09-15,Dark roast,website,2,16,32,no
+K00826,2026-09-15,Subscription,website,3,28,84,no
+K00827,2026-09-15,Dark roast,instagram,1,16,16,no
+K00828,2026-09-16,House blend,instagram,2,16,32,no
+K00829,2026-09-16,Tasting kit,website,2,32,64,no
+K00830,2026-09-16,Tasting kit,instagram,2,32,64,no
+K00831,2026-09-16,Ethiopia Guji,website,2,22,44,no
+K00832,2026-09-16,Dark roast,wholesale,24,11.2,268.8,no
+K00833,2026-09-16,Dark roast,wholesale,15,11.2,168.0,no
+K00834,2026-09-17,Dark roast,website,1,16,16,no
+K00835,2026-09-17,Dark roast,website,1,16,16,no
+K00836,2026-09-17,Dark roast,website,1,16,16,no
+K00837,2026-09-17,House blend,wholesale,30,11.2,336.0,no
+K00838,2026-09-18,House blend,instagram,1,16,16,no
+K00839,2026-09-19,House blend,website,1,16,16,no
+K00840,2026-09-20,Tasting kit,website,1,32,32,no
+K00841,2026-09-21,Tasting kit,website,2,32,64,no
+K00842,2026-09-21,Subscription,instagram,1,28,28,no
+K00843,2026-09-21,Tasting kit,website,1,32,32,no
+K00844,2026-09-21,Dark roast,website,1,16,16,no
+K00845,2026-09-21,House blend,website,1,16,16,no
+K00846,2026-09-22,Subscription,website,1,28,28,no
+K00847,2026-09-22,Gift box,website,1,45,45,no
+K00848,2026-09-22,Gift box,website,1,45,45,no
+K00849,2026-09-22,Gift box,website,1,45,45,no
+K00850,2026-09-22,Dark roast,instagram,2,16,32,no
+K00851,2026-09-22,House blend,website,1,16,16,no
+K00852,2026-09-22,House blend,website,1,16,16,no
+K00853,2026-09-23,Dark roast,website,1,16,16,no
+K00854,2026-09-23,House blend,website,1,16,16,no
+K00855,2026-09-24,Dark roast,website,2,16,32,no
+K00856,2026-09-24,Ethiopia Guji,website,1,22,22,no
+K00857,2026-09-24,Ethiopia Guji,website,1,22,22,no
+K00858,2026-09-24,House blend,website,1,16,16,no
+K00859,2026-09-24,House blend,website,2,16,32,no
+K00860,2026-09-25,Dark roast,website,1,16,16,no
+K00861,2026-09-25,House blend,website,1,16,16,no
+K00862,2026-09-25,Gift box,website,1,45,45,no
+K00863,2026-09-25,Gift box,instagram,1,45,45,no
+K00864,2026-09-26,Ethiopia Guji,website,1,22,22,no
+K00865,2026-09-26,Tasting kit,website,1,32,32,no
+K00866,2026-09-26,Dark roast,website,1,16,16,no
+K00867,2026-09-27,Dark roast,website,1,16,16,no
+K00868,2026-09-27,Tasting kit,website,2,32,64,no
+K00869,2026-09-29,Subscription,instagram,2,28,56,no
+K00870,2026-09-29,Gift box,instagram,2,45,90,no
+K00871,2026-09-29,House blend,instagram,2,16,32,no
+K00872,2026-09-29,House blend,website,2,16,32,no
+K00873,2026-09-29,House blend,website,1,16,16,no
+K00874,2026-09-30,Ethiopia Guji,website,1,22,22,no
+K00875,2026-09-30,Gift box,website,2,45,90,no
+K00876,2026-09-30,House blend,website,1,16,16,no
+K00877,2026-09-30,House blend,website,1,16,16,no
+K00878,2026-09-30,Ethiopia Guji,instagram,2,22,44,no
+K00879,2026-10-01,House blend,instagram,2,16,32,no
+K00880,2026-10-01,House blend,website,1,16,16,no
+K00881,2026-10-01,Ethiopia Guji,website,1,22,22,no
+K00882,2026-10-02,Subscription,website,1,28,28,no
+K00883,2026-10-02,Dark roast,website,1,16,16,no
+K00884,2026-10-02,House blend,website,1,16,16,no
+K00885,2026-10-02,Ethiopia Guji,website,1,22,22,no
+K00886,2026-10-03,Tasting kit,website,1,32,32,no
+K00887,2026-10-03,House blend,website,1,16,16,no
+K00888,2026-10-04,Subscription,website,1,28,28,no
+K00889,2026-10-04,Subscription,website,1,28,28,no
+K00890,2026-10-04,Subscription,website,1,28,28,no
+K00891,2026-10-04,House blend,instagram,1,16,16,no
+K00892,2026-10-04,House blend,instagram,1,16,16,no
+K00893,2026-10-05,House blend,website,1,16,16,no
+K00894,2026-10-05,Dark roast,instagram,1,16,16,no
+K00895,2026-10-05,Dark roast,website,2,16,32,no
+K00896,2026-10-05,House blend,website,1,16,16,no
+K00897,2026-10-06,House blend,website,1,16,16,no
+K00898,2026-10-06,House blend,website,2,16,32,no
+K00899,2026-10-06,Dark roast,website,1,16,16,no
+K00900,2026-10-06,Subscription,website,2,28,56,no
+K00901,2026-10-06,Dark roast,website,1,16,16,yes
+K00902,2026-10-06,House blend,website,1,16,16,no
+K00903,2026-10-07,Dark roast,website,1,16,16,no
+K00904,2026-10-07,House blend,website,1,16,16,no
+K00905,2026-10-07,Ethiopia Guji,wholesale,10,15.4,154.0,no
+K00906,2026-10-08,Dark roast,instagram,1,16,16,no
+K00907,2026-10-08,Gift box,website,1,45,45,no
+K00908,2026-10-08,Tasting kit,website,1,32,32,no
+K00909,2026-10-08,Ethiopia Guji,instagram,1,22,22,no
+K00910,2026-10-08,Gift box,website,1,45,45,no
+K00911,2026-10-08,House blend,website,1,16,16,no
+K00912,2026-10-09,Dark roast,website,1,16,16,no
+K00913,2026-10-09,Tasting kit,website,1,32,32,no
+K00914,2026-10-10,Subscription,website,1,28,28,no
+K00915,2026-10-10,House blend,website,1,16,16,no
+K00916,2026-10-10,Ethiopia Guji,website,1,22,22,no
+K00917,2026-10-10,House blend,website,1,16,16,no
+K00918,2026-10-10,Ethiopia Guji,website,2,22,44,no
+K00919,2026-10-11,House blend,website,1,16,16,no
+K00920,2026-10-12,House blend,instagram,2,16,32,no
+K00921,2026-10-12,Tasting kit,instagram,1,32,32,no
+K00922,2026-10-13,Dark roast,website,2,16,32,no
+K00923,2026-10-13,Dark roast,website,2,16,32,no
+K00924,2026-10-13,House blend,wholesale,24,11.2,268.8,no
+K00925,2026-10-14,House blend,website,1,16,16,no
+K00926,2026-10-14,Ethiopia Guji,instagram,1,22,22,no
+K00927,2026-10-14,Dark roast,website,1,16,16,no
+K00928,2026-10-15,Subscription,website,2,28,56,no
+K00929,2026-10-15,Ethiopia Guji,website,1,22,22,no
+K00930,2026-10-16,House blend,instagram,1,16,16,no
+K00931,2026-10-16,House blend,instagram,1,16,16,no
+K00932,2026-10-16,Subscription,website,1,28,28,no
+K00933,2026-10-16,Subscription,website,1,28,28,no
+K00934,2026-10-16,Subscription,website,1,28,28,no
+K00935,2026-10-16,Gift box,website,3,45,135,no
+K00936,2026-10-16,Gift box,website,1,45,45,no
+K00937,2026-10-16,Ethiopia Guji,wholesale,24,15.4,369.6,no
+K00938,2026-10-17,Ethiopia Guji,instagram,2,22,44,no
+K00939,2026-10-17,Gift box,website,1,45,45,no
+K00940,2026-10-17,Ethiopia Guji,website,1,22,22,no
+K00941,2026-10-17,Dark roast,instagram,2,16,32,no
+K00942,2026-10-17,Tasting kit,instagram,2,32,64,no
+K00943,2026-10-17,Dark roast,wholesale,20,11.2,224.0,no
+K00944,2026-10-18,Dark roast,instagram,2,16,32,no
+K00945,2026-10-18,House blend,instagram,1,16,16,no
+K00946,2026-10-18,House blend,website,1,16,16,no
+K00947,2026-10-19,House blend,instagram,1,16,16,no
+K00948,2026-10-19,Dark roast,website,2,16,32,no
+K00949,2026-10-19,Tasting kit,instagram,2,32,64,no
+K00950,2026-10-19,Ethiopia Guji,website,2,22,44,no
+K00951,2026-10-20,Dark roast,website,1,16,16,no
+K00952,2026-10-20,Ethiopia Guji,website,1,22,22,no
+K00953,2026-10-20,House blend,website,1,16,16,no
+K00954,2026-10-20,Dark roast,website,1,16,16,no
+K00955,2026-10-20,Subscription,website,2,28,56,no
+K00956,2026-10-20,Dark roast,website,1,16,16,no
+K00957,2026-10-21,House blend,website,1,16,16,no
+K00958,2026-10-21,Ethiopia Guji,website,1,22,22,no
+K00959,2026-10-21,Subscription,instagram,1,28,28,no
+K00960,2026-10-22,Dark roast,website,2,16,32,no
+K00961,2026-10-22,Dark roast,website,1,16,16,no
+K00962,2026-10-22,Subscription,instagram,1,28,28,no
+K00963,2026-10-22,House blend,website,1,16,16,no
+K00964,2026-10-22,Dark roast,website,1,16,16,no
+K00965,2026-10-23,Gift box,instagram,1,45,45,no
+K00966,2026-10-23,Ethiopia Guji,website,1,22,22,no
+K00967,2026-10-23,Dark roast,instagram,2,16,32,no
+K00968,2026-10-23,Ethiopia Guji,website,2,22,44,no
+K00969,2026-10-24,House blend,website,1,16,16,no
+K00970,2026-10-24,Ethiopia Guji,website,1,22,22,no
+K00971,2026-10-24,Dark roast,instagram,2,16,32,no
+K00972,2026-10-25,House blend,instagram,1,16,16,no
+K00973,2026-10-25,Dark roast,website,1,16,16,no
+K00974,2026-10-25,Ethiopia Guji,website,1,22,22,no
+K00975,2026-10-26,Subscription,website,1,28,28,no
+K00976,2026-10-26,Dark roast,instagram,2,16,32,no
+K00977,2026-10-26,House blend,website,1,16,16,no
+K00978,2026-10-26,House blend,instagram,1,16,16,no
+K00979,2026-10-27,Subscription,instagram,1,28,28,no
+K00980,2026-10-27,Dark roast,website,1,16,16,no
+K00981,2026-10-27,House blend,instagram,1,16,16,no
+K00982,2026-10-27,Ethiopia Guji,website,1,22,22,no
+K00983,2026-10-28,Ethiopia Guji,website,1,22,22,no
+K00984,2026-10-28,Dark roast,instagram,1,16,16,no
+K00985,2026-10-28,Tasting kit,website,1,32,32,no
+K00986,2026-10-28,House blend,wholesale,10,11.2,112.0,no
+K00987,2026-10-29,Tasting kit,website,1,32,32,no
+K00988,2026-10-29,Dark roast,instagram,1,16,16,no
+K00989,2026-10-29,Gift box,website,1,45,45,no
+K00990,2026-10-30,Gift box,website,1,45,45,no
+K00991,2026-10-30,House blend,website,1,16,16,no
+K00992,2026-10-30,House blend,website,1,16,16,no
+K00993,2026-10-30,House blend,website,1,16,16,no
+K00994,2026-10-30,Ethiopia Guji,website,1,22,22,no
+K00995,2026-10-31,House blend,website,1,16,16,no
+K00996,2026-11-01,Dark roast,website,1,16,16,no
+K00997,2026-11-01,Tasting kit,website,1,32,32,yes
+K00998,2026-11-01,Dark roast,website,1,16,16,no
+K00999,2026-11-01,Dark roast,website,1,16,16,no
+K01000,2026-11-01,Winter Solstice blend,website,1,19,19,no
+K01001,2026-11-02,Gift box,website,1,45,45,no
+K01002,2026-11-02,House blend,instagram,1,16,16,no
+K01003,2026-11-02,Ethiopia Guji,instagram,2,22,44,no
+K01004,2026-11-02,House blend,website,1,16,16,no
+K01005,2026-11-02,House blend,website,1,16,16,no
+K01006,2026-11-02,Dark roast,website,1,16,16,no
+K01007,2026-11-02,Dark roast,website,1,16,16,no
+K01008,2026-11-03,Subscription,website,2,28,56,no
+K01009,2026-11-03,House blend,website,2,16,32,no
+K01010,2026-11-04,Dark roast,instagram,1,16,16,no
+K01011,2026-11-04,Winter Solstice blend,instagram,2,19,38,no
+K01012,2026-11-04,Gift box,website,1,45,45,no
+K01013,2026-11-04,Subscription,website,1,28,28,no
+K01014,2026-11-04,Subscription,instagram,1,28,28,no
+K01015,2026-11-04,House blend,website,1,16,16,no
+K01016,2026-11-05,House blend,website,1,16,16,no
+K01017,2026-11-05,House blend,instagram,1,16,16,yes
+K01018,2026-11-05,Winter Solstice blend,instagram,3,19,57,no
+K01019,2026-11-05,Gift box,instagram,1,45,45,no
+K01020,2026-11-05,Gift box,website,1,45,45,no
+K01021,2026-11-06,Gift box,website,1,45,45,no
+K01022,2026-11-06,Ethiopia Guji,website,1,22,22,no
+K01023,2026-11-06,Ethiopia Guji,website,1,22,22,no
+K01024,2026-11-06,Dark roast,website,1,16,16,no
+K01025,2026-11-07,Gift box,website,2,45,90,no
+K01026,2026-11-07,Gift box,instagram,1,45,45,no
+K01027,2026-11-07,Gift box,website,1,45,45,no
+K01028,2026-11-07,Dark roast,instagram,1,16,16,no
+K01029,2026-11-07,Tasting kit,website,1,32,32,no
+K01030,2026-11-08,Tasting kit,website,2,32,64,no
+K01031,2026-11-08,Tasting kit,website,1,32,32,no
+K01032,2026-11-08,Tasting kit,website,1,32,32,no
+K01033,2026-11-08,Tasting kit,website,1,32,32,no
+K01034,2026-11-08,Gift box,website,1,45,45,no
+K01035,2026-11-08,Gift box,website,1,45,45,no
+K01036,2026-11-08,Winter Solstice blend,instagram,1,19,19,no
+K01037,2026-11-08,Subscription,website,2,28,56,no
+K01038,2026-11-09,Gift box,website,1,45,45,no
+K01039,2026-11-10,House blend,website,2,16,32,yes
+K01040,2026-11-10,Winter Solstice blend,website,1,19,19,no
+K01041,2026-11-10,Winter Solstice blend,website,1,19,19,no
+K01042,2026-11-10,House blend,instagram,2,16,32,no
+K01043,2026-11-10,Subscription,website,2,28,56,no
+K01044,2026-11-10,Dark roast,website,2,16,32,no
+K01045,2026-11-10,House blend,wholesale,10,11.2,112.0,no
+K01046,2026-11-11,Subscription,instagram,2,28,56,no
+K01047,2026-11-11,Gift box,website,1,45,45,no
+K01048,2026-11-11,Gift box,instagram,3,45,135,no
+K01049,2026-11-11,House blend,website,1,16,16,no
+K01050,2026-11-11,Ethiopia Guji,website,1,22,22,no
+K01051,2026-11-11,House blend,website,1,16,16,no
+K01052,2026-11-11,Dark roast,website,1,16,16,no
+K01053,2026-11-12,Dark roast,instagram,1,16,16,no
+K01054,2026-11-12,Ethiopia Guji,website,1,22,22,no
+K01055,2026-11-12,Ethiopia Guji,instagram,1,22,22,yes
+K01056,2026-11-12,House blend,website,1,16,16,no
+K01057,2026-11-12,Ethiopia Guji,instagram,1,22,22,no
+K01058,2026-11-12,House blend,instagram,1,16,16,yes
+K01059,2026-11-12,Ethiopia Guji,wholesale,15,15.4,231.0,no
+K01060,2026-11-13,House blend,instagram,1,16,16,no
+K01061,2026-11-13,Dark roast,instagram,1,16,16,no
+K01062,2026-11-13,Gift box,website,1,45,45,no
+K01063,2026-11-13,Ethiopia Guji,instagram,1,22,22,no
+K01064,2026-11-14,Gift box,instagram,1,45,45,no
+K01065,2026-11-14,Gift box,website,1,45,45,no
+K01066,2026-11-15,Dark roast,website,1,16,16,no
+K01067,2026-11-15,Subscription,instagram,2,28,56,no
+K01068,2026-11-15,House blend,website,1,16,16,no
+K01069,2026-11-15,Gift box,instagram,1,45,45,no
+K01070,2026-11-15,Gift box,website,3,45,135,no
+K01071,2026-11-15,Winter Solstice blend,instagram,1,19,19,no
+K01072,2026-11-15,Ethiopia Guji,website,1,22,22,no
+K01073,2026-11-15,Subscription,website,1,28,28,no
+K01074,2026-11-16,House blend,website,1,16,16,no
+K01075,2026-11-16,Ethiopia Guji,website,1,22,22,no
+K01076,2026-11-16,Winter Solstice blend,website,1,19,19,no
+K01077,2026-11-16,Gift box,website,1,45,45,no
+K01078,2026-11-17,Subscription,instagram,1,28,28,no
+K01079,2026-11-17,Winter Solstice blend,website,1,19,19,no
+K01080,2026-11-17,Winter Solstice blend,website,1,19,19,no
+K01081,2026-11-18,House blend,instagram,1,16,16,no
+K01082,2026-11-18,Winter Solstice blend,instagram,1,19,19,no
+K01083,2026-11-18,Winter Solstice blend,website,1,19,19,no
+K01084,2026-11-18,Dark roast,instagram,1,16,16,no
+K01085,2026-11-19,Dark roast,website,3,16,48,no
+K01086,2026-11-19,House blend,instagram,1,16,16,no
+K01087,2026-11-19,Subscription,instagram,1,28,28,no
+K01088,2026-11-19,House blend,website,1,16,16,no
+K01089,2026-11-19,Ethiopia Guji,instagram,1,22,22,no
+K01090,2026-11-19,Dark roast,website,1,16,16,no
+K01091,2026-11-20,Tasting kit,instagram,1,32,32,no
+K01092,2026-11-20,Winter Solstice blend,website,2,19,38,no
+K01093,2026-11-20,Subscription,instagram,2,28,56,no
+K01094,2026-11-20,House blend,website,1,16,16,no
+K01095,2026-11-20,Subscription,website,2,28,56,no
+K01096,2026-11-21,Ethiopia Guji,instagram,1,22,22,no
+K01097,2026-11-21,House blend,wholesale,15,11.2,168.0,no
+K01098,2026-11-22,Gift box,website,1,45,45,no
+K01099,2026-11-22,Gift box,instagram,1,45,45,no
+K01100,2026-11-22,Gift box,instagram,1,45,45,no
+K01101,2026-11-22,House blend,instagram,1,16,16,no
+K01102,2026-11-23,House blend,website,1,16,16,no
+K01103,2026-11-23,Winter Solstice blend,website,2,19,38,no
+K01104,2026-11-24,House blend,website,1,16,16,no
+K01105,2026-11-24,Winter Solstice blend,website,1,19,19,no
+K01106,2026-11-24,Ethiopia Guji,instagram,2,22,44,no
+K01107,2026-11-24,Winter Solstice blend,instagram,1,19,19,no
+K01108,2026-11-24,Dark roast,website,1,16,16,no
+K01109,2026-11-25,Winter Solstice blend,website,1,19,19,no
+K01110,2026-11-25,Gift box,website,1,45,45,no
+K01111,2026-11-25,Subscription,website,2,28,56,no
+K01112,2026-11-25,Tasting kit,website,1,32,32,no
+K01113,2026-11-26,Ethiopia Guji,website,1,22,22,no
+K01114,2026-11-26,Gift box,instagram,3,45,135,no
+K01115,2026-11-26,Ethiopia Guji,website,2,22,44,no
+K01116,2026-11-26,Ethiopia Guji,website,1,22,22,no
+K01117,2026-11-26,Dark roast,website,2,16,32,no
+K01118,2026-11-26,Gift box,website,1,45,45,no
+K01119,2026-11-27,Gift box,website,1,45,45,no
+K01120,2026-11-27,House blend,website,3,16,48,no
+K01121,2026-11-27,Winter Solstice blend,instagram,1,19,19,no
+K01122,2026-11-27,House blend,website,1,16,16,no
+K01123,2026-11-27,Tasting kit,instagram,2,32,64,no
+K01124,2026-11-28,Tasting kit,instagram,1,32,32,no
+K01125,2026-11-28,Winter Solstice blend,website,1,19,19,no
+K01126,2026-11-28,Dark roast,website,1,16,16,no
+K01127,2026-11-28,Ethiopia Guji,instagram,2,22,44,no
+K01128,2026-11-28,Subscription,instagram,3,28,84,no
+K01129,2026-11-28,Ethiopia Guji,website,1,22,22,no
+K01130,2026-11-29,Winter Solstice blend,website,1,19,19,no
+K01131,2026-11-29,House blend,website,2,16,32,no
+K01132,2026-11-29,Gift box,instagram,2,45,90,no
+K01133,2026-11-29,Ethiopia Guji,website,1,22,22,no
+K01134,2026-11-29,Dark roast,website,1,16,16,no
+K01135,2026-11-30,Gift box,instagram,1,45,45,no
+K01136,2026-11-30,Ethiopia Guji,website,1,22,22,no
+K01137,2026-12-01,Gift box,instagram,1,45,45,no
+K01138,2026-12-01,Dark roast,instagram,1,16,16,no
+K01139,2026-12-01,Gift box,instagram,2,45,90,no
+K01140,2026-12-01,Dark roast,instagram,1,16,16,no
+K01141,2026-12-01,House blend,website,1,16,16,no
+K01142,2026-12-01,Dark roast,website,1,16,16,no
+K01143,2026-12-02,Gift box,website,1,45,45,no
+K01144,2026-12-02,Dark roast,website,1,16,16,no
+K01145,2026-12-02,Winter Solstice blend,website,3,19,57,no
+K01146,2026-12-02,House blend,instagram,1,16,16,no
+K01147,2026-12-02,Gift box,website,2,45,90,no
+K01148,2026-12-03,Gift box,website,1,45,45,no
+K01149,2026-12-03,House blend,instagram,1,16,16,no
+K01150,2026-12-03,Ethiopia Guji,wholesale,15,15.4,231.0,no
+K01151,2026-12-03,House blend,wholesale,10,11.2,112.0,no
+K01152,2026-12-04,House blend,website,2,16,32,no
+K01153,2026-12-04,Ethiopia Guji,website,1,22,22,yes
+K01154,2026-12-04,Winter Solstice blend,website,1,19,19,no
+K01155,2026-12-04,Dark roast,instagram,1,16,16,no
+K01156,2026-12-04,House blend,website,1,16,16,no
+K01157,2026-12-04,Gift box,instagram,1,45,45,no
+K01158,2026-12-04,Subscription,website,1,28,28,no
+K01159,2026-12-04,Ethiopia Guji,website,1,22,22,no
+K01160,2026-12-04,Tasting kit,website,2,32,64,no
+K01161,2026-12-05,House blend,instagram,1,16,16,no
+K01162,2026-12-05,Gift box,instagram,1,45,45,no
+K01163,2026-12-05,Gift box,website,1,45,45,no
+K01164,2026-12-05,Gift box,website,1,45,45,no
+K01165,2026-12-05,Dark roast,website,1,16,16,no
+K01166,2026-12-05,House blend,website,3,16,48,no
+K01167,2026-12-05,Gift box,instagram,1,45,45,no
+K01168,2026-12-05,Dark roast,website,1,16,16,no
+K01169,2026-12-05,Gift box,website,1,45,45,no
+K01170,2026-12-05,Gift box,website,1,45,45,no
+K01171,2026-12-05,Gift box,website,1,45,45,no
+K01172,2026-12-05,Dark roast,website,1,16,16,no
+K01173,2026-12-06,House blend,website,1,16,16,no
+K01174,2026-12-06,Gift box,instagram,1,45,45,no
+K01175,2026-12-06,Dark roast,website,1,16,16,no
+K01176,2026-12-06,Gift box,instagram,1,45,45,no
+K01177,2026-12-06,House blend,website,1,16,16,no
+K01178,2026-12-06,House blend,website,1,16,16,no
+K01179,2026-12-06,Winter Solstice blend,website,2,19,38,no
+K01180,2026-12-06,Dark roast,website,3,16,48,no
+K01181,2026-12-07,Ethiopia Guji,website,1,22,22,no
+K01182,2026-12-07,Winter Solstice blend,website,1,19,19,no
+K01183,2026-12-07,Winter Solstice blend,website,1,19,19,no
+K01184,2026-12-08,Tasting kit,instagram,1,32,32,no
+K01185,2026-12-08,House blend,instagram,1,16,16,no
+K01186,2026-12-08,Winter Solstice blend,website,1,19,19,no
+K01187,2026-12-08,Gift box,website,2,45,90,yes
+K01188,2026-12-08,Winter Solstice blend,website,1,19,19,no
+K01189,2026-12-08,Tasting kit,website,1,32,32,no
+K01190,2026-12-08,House blend,website,1,16,16,no
+K01191,2026-12-08,Gift box,website,1,45,45,no
+K01192,2026-12-08,Winter Solstice blend,website,2,19,38,no
+K01193,2026-12-08,House blend,website,1,16,16,no
+K01194,2026-12-09,Gift box,website,1,45,45,no
+K01195,2026-12-09,Dark roast,website,1,16,16,no
+K01196,2026-12-09,Ethiopia Guji,instagram,1,22,22,no
+K01197,2026-12-10,Gift box,website,1,45,45,no
+K01198,2026-12-10,Dark roast,website,2,16,32,no
+K01199,2026-12-10,Gift box,website,2,45,90,yes
+K01200,2026-12-10,Ethiopia Guji,website,1,22,22,no
+K01201,2026-12-10,Winter Solstice blend,instagram,2,19,38,no
+K01202,2026-12-10,Gift box,website,1,45,45,no
+K01203,2026-12-10,Subscription,website,2,28,56,no
+K01204,2026-12-10,Tasting kit,website,2,32,64,no
+K01205,2026-12-11,House blend,website,1,16,16,no
+K01206,2026-12-11,Dark roast,website,2,16,32,no
+K01207,2026-12-11,House blend,website,1,16,16,no
+K01208,2026-12-11,Winter Solstice blend,website,1,19,19,no
+K01209,2026-12-11,Dark roast,website,1,16,16,no
+K01210,2026-12-11,Tasting kit,instagram,2,32,64,no
+K01211,2026-12-11,Tasting kit,instagram,1,32,32,yes
+K01212,2026-12-11,Winter Solstice blend,instagram,2,19,38,no
+K01213,2026-12-11,Tasting kit,instagram,2,32,64,no
+K01214,2026-12-11,Subscription,instagram,1,28,28,no
+K01215,2026-12-12,Gift box,website,1,45,45,yes
+K01216,2026-12-12,Gift box,website,2,45,90,yes
+K01217,2026-12-12,Dark roast,instagram,2,16,32,no
+K01218,2026-12-12,House blend,website,1,16,16,no
+K01219,2026-12-13,Winter Solstice blend,website,1,19,19,no
+K01220,2026-12-13,Tasting kit,website,1,32,32,no
+K01221,2026-12-13,Gift box,website,1,45,45,no
+K01222,2026-12-13,Gift box,website,1,45,45,no
+K01223,2026-12-13,House blend,website,1,16,16,no
+K01224,2026-12-13,Subscription,website,1,28,28,no
+K01225,2026-12-13,Gift box,website,1,45,45,no
+K01226,2026-12-13,Dark roast,website,1,16,16,no
+K01227,2026-12-13,Ethiopia Guji,wholesale,20,15.4,308.0,no
+K01228,2026-12-14,Dark roast,website,1,16,16,no
+K01229,2026-12-14,Dark roast,website,2,16,32,no
+K01230,2026-12-14,House blend,website,1,16,16,no
+K01231,2026-12-14,Gift box,instagram,2,45,90,no
+K01232,2026-12-14,Winter Solstice blend,instagram,1,19,19,no
+K01233,2026-12-14,Gift box,website,1,45,45,yes
+K01234,2026-12-14,Dark roast,instagram,1,16,16,no
+K01235,2026-12-14,Gift box,website,1,45,45,no
+K01236,2026-12-14,House blend,website,1,16,16,no
+K01237,2026-12-14,Dark roast,website,1,16,16,no
+K01238,2026-12-14,House blend,website,2,16,32,no
+K01239,2026-12-14,House blend,website,1,16,16,no
+K01240,2026-12-14,Gift box,website,1,45,45,no
+K01241,2026-12-14,Dark roast,instagram,2,16,32,no
+K01242,2026-12-15,House blend,website,1,16,16,no
+K01243,2026-12-15,Winter Solstice blend,instagram,3,19,57,no
+K01244,2026-12-15,House blend,website,2,16,32,no
+K01245,2026-12-15,Gift box,instagram,2,45,90,no
+K01246,2026-12-15,Subscription,instagram,1,28,28,no
+K01247,2026-12-15,House blend,website,2,16,32,no
+K01248,2026-12-15,Dark roast,website,1,16,16,no
+K01249,2026-12-16,Ethiopia Guji,website,2,22,44,no
+K01250,2026-12-16,Gift box,website,1,45,45,no
+K01251,2026-12-16,House blend,website,1,16,16,no
+K01252,2026-12-16,Winter Solstice blend,website,1,19,19,no
+K01253,2026-12-16,Subscription,instagram,1,28,28,no
+K01254,2026-12-16,House blend,website,2,16,32,no
+K01255,2026-12-16,Winter Solstice blend,instagram,1,19,19,no
+K01256,2026-12-16,Ethiopia Guji,website,1,22,22,no
+K01257,2026-12-16,Gift box,instagram,1,45,45,no
+K01258,2026-12-16,House blend,website,1,16,16,no
+K01259,2026-12-16,House blend,website,1,16,16,no
+K01260,2026-12-17,Winter Solstice blend,website,1,19,19,no
+K01261,2026-12-17,House blend,website,3,16,48,no
+K01262,2026-12-17,Dark roast,website,1,16,16,no
+K01263,2026-12-17,Dark roast,instagram,1,16,16,no
+K01264,2026-12-17,Gift box,instagram,1,45,45,no
+K01265,2026-12-17,Gift box,website,3,45,135,no
+K01266,2026-12-18,Ethiopia Guji,website,1,22,22,no
+K01267,2026-12-18,Gift box,instagram,1,45,45,no
+K01268,2026-12-18,Gift box,website,1,45,45,no
+K01269,2026-12-18,House blend,website,1,16,16,no
+K01270,2026-12-19,House blend,website,1,16,16,no
+K01271,2026-12-19,Gift box,website,1,45,45,no
+K01272,2026-12-19,Winter Solstice blend,instagram,1,19,19,no
+K01273,2026-12-19,Tasting kit,website,2,32,64,no
+K01274,2026-12-19,Ethiopia Guji,website,2,22,44,no
+K01275,2026-12-19,Gift box,website,1,45,45,no
+K01276,2026-12-19,Gift box,website,2,45,90,yes
+K01277,2026-12-20,House blend,instagram,1,16,16,no
+K01278,2026-12-20,Winter Solstice blend,website,1,19,19,no
+K01279,2026-12-20,House blend,instagram,1,16,16,no
+K01280,2026-12-20,Gift box,website,1,45,45,no
+K01281,2026-12-20,Gift box,website,1,45,45,no
+K01282,2026-12-20,Gift box,website,2,45,90,no
+K01283,2026-12-20,Gift box,instagram,1,45,45,no
+K01284,2026-12-20,Gift box,website,2,45,90,no
+K01285,2026-12-20,Dark roast,instagram,2,16,32,no
+K01286,2026-12-21,Dark roast,website,1,16,16,no
+K01287,2026-12-21,Gift box,instagram,1,45,45,no
+K01288,2026-12-22,Gift box,website,1,45,45,no
+K01289,2026-12-22,Subscription,instagram,1,28,28,no
+K01290,2026-12-22,Gift box,instagram,1,45,45,no
+K01291,2026-12-22,Gift box,website,1,45,45,no
+K01292,2026-12-22,Ethiopia Guji,instagram,1,22,22,no
+K01293,2026-12-22,Gift box,website,1,45,45,no
+K01294,2026-12-22,Gift box,instagram,1,45,45,no
+K01295,2026-12-22,Gift box,website,1,45,45,no
+K01296,2026-12-22,House blend,instagram,1,16,16,no
+K01297,2026-12-23,Gift box,instagram,1,45,45,no
+K01298,2026-12-23,Subscription,website,1,28,28,no
+K01299,2026-12-23,House blend,instagram,1,16,16,no
+K01300,2026-12-23,House blend,website,1,16,16,no
+K01301,2026-12-23,House blend,website,3,16,48,no
+K01302,2026-12-23,Dark roast,website,1,16,16,no
+K01303,2026-12-23,Gift box,website,2,45,90,no
+K01304,2026-12-23,Gift box,website,1,45,45,no
+K01305,2026-12-23,Tasting kit,website,1,32,32,no
+K01306,2026-12-24,Winter Solstice blend,website,1,19,19,no
+K01307,2026-12-24,Gift box,instagram,2,45,90,yes
+K01308,2026-12-24,Gift box,website,1,45,45,no
+K01309,2026-12-24,Gift box,website,1,45,45,yes
+K01310,2026-12-24,Subscription,instagram,1,28,28,no
+K01311,2026-12-24,Gift box,website,3,45,135,no
+K01312,2026-12-24,Gift box,instagram,1,45,45,no
+K01313,2026-12-25,Dark roast,instagram,1,16,16,no
+K01314,2026-12-25,Subscription,website,1,28,28,no
+K01315,2026-12-25,Dark roast,website,1,16,16,no
+K01316,2026-12-25,House blend,website,1,16,16,no
+K01317,2026-12-25,Winter Solstice blend,website,1,19,19,no
+K01318,2026-12-25,Dark roast,instagram,1,16,16,no
+K01319,2026-12-25,House blend,instagram,1,16,16,no
+K01320,2026-12-25,House blend,website,1,16,16,no
+K01321,2026-12-25,Gift box,website,1,45,45,no
+K01322,2026-12-25,House blend,instagram,1,16,16,no
+K01323,2026-12-25,Dark roast,website,1,16,16,no
+K01324,2026-12-25,Gift box,website,1,45,45,no
+K01325,2026-12-26,Gift box,instagram,2,45,90,no
+K01326,2026-12-26,Winter Solstice blend,website,1,19,19,no
+K01327,2026-12-26,Ethiopia Guji,website,1,22,22,no
+K01328,2026-12-26,Winter Solstice blend,website,1,19,19,no
+K01329,2026-12-26,Winter Solstice blend,instagram,1,19,19,no
+K01330,2026-12-26,Winter Solstice blend,website,3,19,57,no
+K01331,2026-12-26,Subscription,instagram,1,28,28,no
+K01332,2026-12-27,Gift box,instagram,1,45,45,no
+K01333,2026-12-27,Gift box,instagram,1,45,45,no
+K01334,2026-12-27,Dark roast,website,3,16,48,no
+K01335,2026-12-27,Subscription,website,1,28,28,no
+K01336,2026-12-27,Winter Solstice blend,instagram,1,19,19,no
+K01337,2026-12-27,House blend,website,2,16,32,no
+K01338,2026-12-27,Gift box,website,2,45,90,no
+K01339,2026-12-28,Tasting kit,instagram,1,32,32,no
+K01340,2026-12-28,Winter Solstice blend,website,2,19,38,no
+K01341,2026-12-28,House blend,instagram,1,16,16,no
+K01342,2026-12-28,Subscription,website,1,28,28,no
+K01343,2026-12-28,Winter Solstice blend,website,2,19,38,no
+K01344,2026-12-28,Dark roast,website,1,16,16,no
+K01345,2026-12-28,House blend,website,1,16,16,no
+K01346,2026-12-28,Ethiopia Guji,website,1,22,22,no
+K01347,2026-12-28,Subscription,website,1,28,28,no
+K01348,2026-12-28,Ethiopia Guji,instagram,1,22,22,no
+K01349,2026-12-28,Subscription,instagram,1,28,28,yes
+K01350,2026-12-28,Subscription,website,1,28,28,no
+K01351,2026-12-28,Ethiopia Guji,website,1,22,22,no
+K01352,2026-12-28,Gift box,website,3,45,135,no
+K01353,2026-12-29,Winter Solstice blend,website,3,19,57,no
+K01354,2026-12-29,House blend,instagram,1,16,16,no
+K01355,2026-12-29,Subscription,website,1,28,28,no
+K01356,2026-12-29,Gift box,website,2,45,90,no
+K01357,2026-12-29,Gift box,website,1,45,45,no
+K01358,2026-12-29,Gift box,website,1,45,45,no
+K01359,2026-12-29,House blend,instagram,2,16,32,no
+K01360,2026-12-29,Dark roast,website,1,16,16,no
+K01361,2026-12-29,Ethiopia Guji,wholesale,15,15.4,231.0,no
+K01362,2026-12-30,Subscription,website,1,28,28,no
+K01363,2026-12-30,House blend,website,1,16,16,no
+K01364,2026-12-30,House blend,instagram,1,16,16,no
+K01365,2026-12-31,Winter Solstice blend,website,1,19,19,no
+K01366,2026-12-31,Subscription,website,1,28,28,no
+K01367,2026-12-31,Tasting kit,instagram,1,32,32,no
+K01368,2026-12-31,Subscription,website,1,28,28,no
+K01369,2026-12-31,Gift box,website,1,45,45,no
+K01370,2026-12-31,Tasting kit,instagram,3,32,96,no
+K01371,2026-12-31,Winter Solstice blend,instagram,3,19,57,no
